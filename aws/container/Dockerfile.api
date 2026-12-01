@@ -1,0 +1,13 @@
+# AWS Lambda Container Image for Flask CRM API + SQLAlchemy + PostgreSQL + ML
+FROM public.ecr.aws/lambda/python:3.12
+
+COPY backend/requirements.txt ${LAMBDA_TASK_ROOT}/backend/requirements.txt
+RUN pip install --no-cache-dir -r ${LAMBDA_TASK_ROOT}/backend/requirements.txt
+
+COPY backend/ ${LAMBDA_TASK_ROOT}/backend/
+COPY ml/ ${LAMBDA_TASK_ROOT}/ml/
+COPY aws/ ${LAMBDA_TASK_ROOT}/aws/
+
+ENV PYTHONPATH="${LAMBDA_TASK_ROOT}/aws/lambdas:${LAMBDA_TASK_ROOT}/backend:${LAMBDA_TASK_ROOT}"
+
+CMD ["aws.lambdas.api_handler.lambda_handler"]

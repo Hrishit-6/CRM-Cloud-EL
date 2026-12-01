@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: cloudpulse-crm-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: gunicorn --chdir backend --workers 1 --threads 4 --bind 0.0.0.0:$PORT app:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: AUTO_INIT_DB
+        value: "true"
+      - key: ENABLE_LOCAL_SCHEDULER
+        value: "true"
+      - key: ALLOW_PUBLIC_REGISTRATION
+        value: "true"

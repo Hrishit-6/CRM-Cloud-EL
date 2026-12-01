@@ -1,0 +1,2516 @@
+lead_source,customer_type,previous_campaign_response,engagement_score,previous_interactions,expected_deal_value,days_since_creation,days_since_last_contact,converted
+Social Media,Enterprise,Positive,55.7,2,44174.67,71,2,1
+Cold Call,Startup,No Response,29.3,2,2149.31,88,1,1
+Trade Show,Individual,No Response,52.3,2,989.71,43,10,0
+Email Campaign,Startup,Positive,35.4,6,5859.82,72,3,0
+Website,SMB,Positive,49.9,5,2169.46,29,8,0
+Partner,Enterprise,Neutral,2.0,5,28095.2,75,3,0
+Social Media,Individual,No Response,31.2,5,1101.35,48,3,0
+Social Media,Individual,No Response,88.2,6,2069.63,46,4,1
+Website,SMB,No Response,74.3,3,5018.94,10,6,0
+Cold Call,Startup,Neutral,85.0,3,2650.18,59,8,0
+Referral,SMB,Positive,86.5,7,,71,1,1
+Partner,SMB,Neutral,70.8,5,3658.49,45,5,0
+Email Campaign,Enterprise,Positive,46.0,3,39151.75,15,1,0
+Social Media,Enterprise,No Response,33.2,5,65318.36,61,7,0
+Cold Call,Enterprise,Positive,81.2,2,33100.61,56,14,1
+Website,Startup,Neutral,57.4,2,3021.55,77,3,0
+Cold Call,Enterprise,Neutral,100.0,4,32198.61,86,5,1
+Website,Enterprise,Neutral,48.0,6,22509.56,22,1,1
+Social Media,SMB,No Response,99.4,1,,27,6,1
+Email Campaign,Enterprise,Neutral,52.6,5,25439.33,85,7,1
+Social Media,Enterprise,Negative,85.4,3,40639.23,11,1,0
+Referral,SMB,No Response,93.3,2,8808.35,82,1,0
+Partner,SMB,Negative,33.5,4,3122.53,14,5,0
+Trade Show,Startup,No Response,45.3,4,3643.73,38,1,0
+Social Media,Individual,No Response,33.3,5,2188.69,13,13,0
+Website,Enterprise,No Response,28.9,4,26862.01,87,2,0
+Cold Call,Individual,Neutral,70.7,3,2539.08,45,2,1
+Website,Individual,Neutral,51.7,4,2746.07,79,1,0
+Website,Startup,No Response,57.2,1,3209.19,3,0,0
+Email Campaign,Startup,Positive,68.2,3,3620.07,4,1,1
+Social Media,Startup,Positive,15.1,4,3533.65,48,1,0
+Partner,Startup,No Response,84.3,7,4141.19,4,0,1
+Referral,Startup,Positive,48.3,5,9289.57,49,5,1
+Referral,Enterprise,Neutral,67.7,1,27127.99,63,12,1
+Cold Call,Individual,No Response,69.7,1,1156.02,44,6,0
+Website,SMB,Positive,86.2,4,5133.14,70,6,0
+Website,Startup,Negative,53.7,5,3037.8,10,0,1
+Cold Call,SMB,Positive,9.3,4,14246.76,23,2,0
+Website,Enterprise,,57.3,4,7398.51,15,3,0
+Email Campaign,SMB,No Response,60.4,4,6514.31,45,1,0
+Cold Call,SMB,,,2,4157.23,36,1,0
+Social Media,SMB,Positive,59.2,4,8804.33,48,4,1
+Email Campaign,SMB,Neutral,48.1,1,4101.59,14,0,0
+Referral,SMB,Neutral,26.5,9,3920.3,40,12,0
+Social Media,SMB,,70.8,4,15031.99,69,5,1
+Social Media,SMB,Negative,43.6,4,7397.69,7,3,0
+Referral,Individual,Positive,,5,,71,0,1
+Referral,Enterprise,No Response,45.8,3,82850.74,20,2,0
+Email Campaign,SMB,Positive,83.2,6,13821.08,78,8,1
+Website,SMB,Negative,55.1,5,6436.72,73,4,1
+Website,SMB,Positive,57.7,3,6516.07,40,5,1
+Website,SMB,Neutral,46.3,7,6531.31,7,3,1
+,Startup,Neutral,66.2,5,5354.42,35,2,1
+Email Campaign,Individual,Positive,85.7,1,1636.95,56,4,0
+Email Campaign,SMB,No Response,70.3,9,6904.27,31,6,1
+Social Media,Startup,Positive,,3,2736.9,57,12,0
+Cold Call,Enterprise,Neutral,69.3,4,13731.8,74,23,0
+Email Campaign,SMB,Neutral,25.6,2,8441.0,86,1,0
+Website,SMB,No Response,36.7,8,6986.98,36,5,1
+,Enterprise,Positive,,7,22380.31,88,1,1
+Email Campaign,SMB,Positive,40.0,7,16837.96,23,0,0
+Cold Call,Startup,Positive,32.6,5,6846.23,85,6,0
+Email Campaign,Startup,Neutral,14.8,5,,13,2,0
+Social Media,SMB,Positive,26.4,1,5826.05,49,4,1
+Email Campaign,SMB,Negative,50.4,5,2954.89,60,2,0
+Cold Call,SMB,Neutral,54.5,0,13776.29,4,1,0
+Cold Call,Enterprise,No Response,38.6,2,22613.01,40,1,0
+Referral,Enterprise,Neutral,57.7,5,11527.37,25,4,1
+Website,Startup,Positive,46.5,6,3641.81,73,8,1
+Cold Call,Individual,Neutral,80.0,4,1040.9,43,2,0
+Website,Enterprise,Neutral,52.4,3,44689.47,10,0,0
+Referral,SMB,Neutral,71.3,5,3525.81,4,4,1
+Trade Show,Startup,Neutral,60.5,1,4802.14,3,3,0
+Website,Startup,Neutral,25.2,4,4845.76,4,4,0
+Website,SMB,Negative,54.0,1,7892.02,44,3,0
+Referral,SMB,Positive,28.8,2,6437.97,29,0,0
+Referral,Startup,Neutral,53.6,3,1615.54,19,3,0
+Email Campaign,Startup,Positive,39.6,3,3265.48,35,6,1
+,Enterprise,Neutral,64.4,5,,39,0,0
+Social Media,Individual,No Response,26.5,7,785.64,52,1,0
+Email Campaign,Enterprise,Positive,56.3,2,35766.18,45,25,0
+Referral,Startup,No Response,68.6,1,7701.17,84,1,1
+Social Media,Enterprise,Neutral,76.0,6,30978.83,34,8,1
+Website,Enterprise,Positive,39.2,5,39893.69,35,2,1
+Website,Enterprise,Negative,56.4,4,36324.05,37,3,0
+Website,SMB,Neutral,60.1,4,8955.33,5,3,1
+Social Media,SMB,No Response,90.0,3,5537.6,67,6,0
+Cold Call,Enterprise,Neutral,23.4,4,17177.87,49,7,0
+Website,SMB,Negative,36.0,4,7758.23,36,5,0
+,SMB,Neutral,100.0,3,12905.63,32,0,1
+Website,Startup,Neutral,50.0,9,5200.99,47,5,1
+Email Campaign,Individual,No Response,14.4,1,2123.15,81,0,0
+Cold Call,Startup,Neutral,43.2,5,2500.55,36,12,0
+Referral,Enterprise,Neutral,2.0,6,34975.65,39,7,1
+Referral,SMB,Negative,61.3,6,6793.82,12,4,1
+Email Campaign,Individual,Neutral,73.8,5,1324.63,29,4,1
+Referral,Enterprise,No Response,35.9,3,44493.49,67,2,0
+Website,SMB,No Response,45.6,5,23379.68,65,1,1
+Website,Individual,No Response,76.3,5,1436.89,72,6,0
+Partner,Individual,Negative,17.5,6,1510.63,44,20,0
+Trade Show,SMB,Neutral,26.9,4,10729.16,81,4,0
+Email Campaign,Startup,Neutral,51.0,4,5574.35,50,0,0
+Referral,SMB,Positive,39.4,4,,12,0,1
+Partner,Startup,No Response,49.5,6,3621.11,14,6,0
+Social Media,Enterprise,No Response,28.2,5,8489.62,45,0,0
+Email Campaign,Enterprise,Neutral,60.7,6,17687.22,34,0,1
+Cold Call,SMB,Positive,52.7,3,7528.52,10,1,0
+Referral,Enterprise,Neutral,68.1,6,60708.56,5,1,1
+Website,Startup,Neutral,60.4,6,4665.15,56,3,0
+Trade Show,SMB,No Response,60.5,5,8196.1,68,1,0
+Cold Call,Individual,Positive,24.2,3,1387.95,20,3,0
+Website,Startup,No Response,66.8,6,7607.45,22,22,0
+Referral,SMB,No Response,48.7,5,7702.31,48,9,0
+Email Campaign,Startup,Negative,52.3,6,2939.68,11,3,0
+Website,SMB,Positive,79.1,4,12190.69,75,4,1
+Trade Show,SMB,Negative,40.2,8,9513.69,53,0,1
+Social Media,Enterprise,No Response,85.7,4,36657.96,33,1,0
+Email Campaign,Individual,No Response,87.8,5,1079.64,52,10,0
+Cold Call,Startup,Positive,72.6,5,5798.07,15,5,1
+Email Campaign,Individual,Neutral,,1,1073.47,29,2,0
+Email Campaign,Individual,No Response,7.9,2,2653.14,48,22,0
+Email Campaign,Individual,Neutral,79.7,7,950.93,86,0,1
+Website,Enterprise,,58.5,11,25433.82,76,8,0
+Referral,Individual,Neutral,39.6,2,3267.82,57,8,0
+Website,SMB,Neutral,81.8,6,8419.22,30,0,1
+Cold Call,SMB,Positive,37.0,3,7337.33,83,11,0
+Referral,SMB,Neutral,46.7,8,10922.9,12,3,1
+Website,SMB,Positive,67.5,4,8798.92,27,4,1
+Website,SMB,Negative,31.5,3,6642.29,39,0,0
+Email Campaign,SMB,Negative,53.6,8,8234.46,50,3,0
+Website,Enterprise,Neutral,80.0,5,36730.51,60,2,1
+Partner,SMB,Positive,60.6,4,10444.27,37,10,0
+Email Campaign,Individual,Positive,83.4,6,1211.7,84,3,0
+Referral,Startup,Neutral,80.9,3,5368.22,37,11,0
+Email Campaign,SMB,Negative,56.2,7,38197.62,57,10,0
+Website,SMB,Neutral,,4,9874.71,5,5,0
+Partner,SMB,Positive,31.7,3,12324.63,14,1,1
+Cold Call,Enterprise,Positive,72.8,3,41235.18,20,16,0
+Social Media,Startup,Positive,,6,4693.25,1,1,0
+Website,Enterprise,No Response,48.8,5,28761.51,78,1,0
+Cold Call,Startup,No Response,63.4,1,4006.12,56,4,0
+,Startup,Neutral,88.3,6,2744.31,76,0,0
+Partner,SMB,Neutral,43.3,4,5408.2,30,0,0
+Email Campaign,Individual,Negative,41.8,3,742.13,10,4,0
+Cold Call,SMB,Neutral,54.8,4,4498.9,30,2,0
+Referral,Individual,No Response,63.7,3,1384.25,2,1,1
+Referral,Startup,Negative,52.6,3,9092.7,28,5,0
+Cold Call,Startup,Neutral,79.1,3,,10,0,0
+Cold Call,Startup,Negative,38.4,6,3772.88,20,4,0
+Website,Startup,Positive,58.6,2,2824.48,57,0,0
+Social Media,Individual,No Response,65.8,3,2379.43,86,0,0
+,SMB,Positive,47.2,5,3719.77,22,2,0
+Website,Startup,Neutral,74.5,4,,88,2,1
+Cold Call,Startup,Positive,59.3,7,5080.84,68,10,0
+Website,SMB,Positive,73.4,6,5903.22,11,3,1
+Email Campaign,Individual,Positive,60.3,3,1381.49,1,1,0
+Referral,SMB,Neutral,64.3,4,6400.12,11,11,0
+Email Campaign,SMB,No Response,42.1,5,5731.34,64,11,0
+Social Media,Enterprise,Neutral,42.1,6,29380.57,60,2,0
+Social Media,Enterprise,Neutral,82.9,4,56991.88,79,2,0
+Website,Startup,Negative,70.0,6,4283.84,47,3,0
+Trade Show,SMB,Negative,33.5,2,3325.55,4,4,0
+Website,SMB,Positive,60.0,3,8396.11,89,6,1
+,SMB,,3.8,2,14571.97,78,3,0
+Cold Call,SMB,,43.4,3,11956.37,64,9,0
+Referral,Startup,No Response,77.1,8,3359.1,82,3,0
+Social Media,Individual,Neutral,53.2,5,2999.68,25,16,0
+Social Media,Enterprise,No Response,58.6,7,52918.29,48,16,0
+Referral,SMB,Positive,2.0,4,4418.48,48,4,0
+Partner,SMB,Neutral,47.4,10,11969.2,26,2,0
+Referral,SMB,No Response,63.4,10,20016.32,89,4,1
+Cold Call,SMB,No Response,66.2,4,10658.47,51,3,0
+Website,SMB,No Response,77.2,8,20211.28,82,14,0
+Partner,SMB,Positive,51.4,3,5829.56,28,2,0
+Website,SMB,Positive,52.4,3,7526.41,45,0,0
+Website,SMB,Positive,26.7,3,4896.98,84,5,0
+Cold Call,SMB,Positive,51.5,6,8259.62,16,12,0
+Partner,Startup,Positive,28.2,7,1876.48,49,5,0
+Trade Show,Startup,Neutral,,6,2539.9,71,0,0
+Social Media,SMB,Neutral,32.1,8,6243.05,72,3,1
+Trade Show,Startup,No Response,89.2,6,2697.37,67,0,1
+Trade Show,Startup,Neutral,50.0,1,5356.08,55,1,0
+Cold Call,Enterprise,Positive,60.8,9,14031.31,1,1,1
+Referral,SMB,No Response,44.7,6,4300.59,26,19,0
+Social Media,SMB,Positive,16.6,6,2854.05,71,0,0
+Email Campaign,Startup,Negative,76.6,5,3575.88,45,4,0
+Referral,Enterprise,Positive,8.2,3,29930.26,32,0,0
+Website,Startup,Neutral,43.8,3,3509.53,79,3,0
+Social Media,SMB,Negative,54.8,6,6420.06,31,1,0
+Referral,SMB,Neutral,61.1,4,7477.44,35,8,1
+Partner,Individual,No Response,40.0,5,2642.96,36,2,0
+Website,SMB,No Response,15.6,8,27042.38,31,2,0
+Website,Individual,Positive,38.4,2,1114.86,46,6,0
+Social Media,Individual,No Response,39.5,3,2537.51,86,11,0
+Website,Individual,Negative,39.0,4,1353.94,89,9,0
+Website,Enterprise,Negative,77.3,5,39701.62,30,2,1
+Email Campaign,Startup,Neutral,29.3,3,5173.97,33,13,0
+Trade Show,Enterprise,Neutral,62.6,4,19627.38,77,2,0
+Website,SMB,No Response,59.5,6,5198.73,52,1,0
+Referral,Individual,Neutral,77.1,2,2501.74,16,0,0
+Social Media,Startup,Positive,53.1,3,,49,3,0
+Partner,SMB,Positive,73.4,7,7082.05,71,14,1
+Cold Call,SMB,Positive,52.2,2,8996.04,36,7,1
+Website,Startup,Neutral,65.6,2,2456.84,55,4,0
+Website,Startup,Positive,22.9,1,4669.4,69,0,0
+Website,SMB,Positive,2.0,2,35015.93,11,11,0
+Website,Individual,Positive,64.3,3,1388.5,87,15,0
+Email Campaign,Enterprise,Negative,65.5,4,33001.39,6,4,1
+Website,Enterprise,Positive,66.5,5,47606.77,11,1,0
+Cold Call,Startup,Positive,44.5,7,1997.5,27,1,0
+Email Campaign,Individual,Neutral,88.8,6,1411.44,2,2,0
+Email Campaign,SMB,Positive,45.9,3,10952.34,59,7,1
+Website,SMB,Negative,65.3,5,6313.52,47,2,0
+Social Media,Enterprise,Negative,69.1,4,,33,21,0
+Email Campaign,Individual,Neutral,93.8,2,1165.84,88,3,0
+Social Media,Enterprise,Neutral,49.0,3,29782.09,25,10,0
+Website,SMB,Neutral,,2,2663.44,79,8,0
+Website,Individual,Positive,23.0,5,642.31,52,6,0
+Partner,Enterprise,Neutral,90.2,1,20432.92,62,2,1
+Referral,SMB,Positive,65.3,4,6752.89,85,5,0
+Referral,SMB,Positive,66.0,3,3742.68,23,3,1
+Cold Call,Startup,,100.0,2,19727.72,11,0,0
+Email Campaign,SMB,Positive,63.2,5,6201.23,71,9,1
+,SMB,Positive,27.3,6,,58,15,1
+Referral,Enterprise,Neutral,51.7,5,39561.48,18,10,1
+Partner,Startup,Neutral,34.6,4,3082.01,82,10,0
+Website,Startup,Positive,47.3,4,18054.36,64,3,0
+Cold Call,Enterprise,Positive,47.1,3,58727.51,49,1,1
+Email Campaign,SMB,Positive,43.1,4,7806.28,12,4,0
+Website,Individual,Positive,25.3,3,1819.52,86,0,0
+Website,Enterprise,No Response,91.0,4,34404.62,47,0,1
+Referral,SMB,Negative,62.6,2,6611.22,54,6,0
+Partner,SMB,Neutral,51.0,3,9743.69,3,1,1
+Email Campaign,SMB,Neutral,72.7,4,9042.9,60,2,1
+Partner,SMB,No Response,66.4,6,9195.97,75,12,0
+Social Media,SMB,No Response,,12,9410.42,71,1,0
+Cold Call,Enterprise,Positive,71.1,2,24610.63,34,4,0
+Social Media,SMB,Positive,58.9,4,6444.19,18,5,1
+Website,Startup,Neutral,70.7,2,3041.44,40,0,0
+Website,SMB,Neutral,,0,6647.9,50,2,0
+Social Media,Enterprise,Positive,59.6,4,16506.78,24,1,0
+Social Media,Startup,Neutral,51.2,4,,55,3,0
+Website,Enterprise,Neutral,89.7,6,39319.45,83,5,1
+Cold Call,Startup,Positive,45.5,1,4867.34,11,2,0
+Email Campaign,SMB,Neutral,64.6,4,5475.63,22,3,1
+Trade Show,Startup,No Response,65.1,5,2206.63,41,13,0
+Email Campaign,Enterprise,Neutral,,3,39342.8,16,2,0
+Referral,Enterprise,Positive,38.2,1,32539.29,69,9,0
+Referral,SMB,Positive,48.2,4,,6,0,1
+,Enterprise,No Response,45.2,4,27707.13,4,0,0
+,Enterprise,Neutral,23.9,6,35509.64,32,2,0
+Trade Show,Startup,Positive,41.7,3,5157.91,37,2,0
+Cold Call,Startup,Positive,61.9,3,5374.09,63,2,0
+Website,Enterprise,No Response,83.9,4,20961.06,13,2,1
+Website,Individual,No Response,68.2,2,1656.71,70,1,1
+Social Media,Startup,Negative,2.0,3,1742.51,16,6,0
+Social Media,Individual,,,7,1077.08,85,4,0
+Website,Startup,Neutral,43.7,4,2902.59,46,7,1
+Website,Startup,Neutral,66.0,5,18737.92,69,0,0
+Email Campaign,SMB,Positive,55.7,1,14909.54,3,3,0
+Website,Startup,No Response,51.8,9,8652.96,64,0,1
+Social Media,Individual,No Response,53.8,2,1296.04,38,2,0
+Referral,Enterprise,Positive,55.5,3,62118.95,45,5,1
+Website,SMB,Negative,85.6,2,,3,1,0
+Partner,Enterprise,Neutral,55.6,5,117681.83,56,6,0
+,Individual,Positive,79.9,5,,83,5,0
+Referral,SMB,Neutral,76.7,1,8735.34,89,8,1
+Website,Startup,Negative,70.7,7,5911.66,79,1,0
+Website,Startup,Negative,16.7,2,7970.71,64,4,0
+Website,Individual,Neutral,,2,1088.46,19,9,0
+Website,Enterprise,Negative,45.9,6,28773.38,33,0,0
+Website,Startup,Negative,71.7,5,3588.44,6,6,1
+Website,Individual,No Response,34.6,1,1135.42,21,1,0
+Email Campaign,Enterprise,No Response,29.9,1,26478.72,23,1,0
+Email Campaign,Startup,Neutral,99.5,7,3257.87,60,5,1
+Referral,SMB,No Response,34.9,5,12069.61,3,3,0
+Referral,Startup,Neutral,81.2,1,2580.16,83,0,1
+Cold Call,SMB,No Response,58.6,3,9766.28,66,1,0
+Trade Show,SMB,Positive,46.8,7,5148.7,60,4,1
+Trade Show,Enterprise,No Response,55.0,2,29510.22,52,0,1
+Website,Enterprise,Negative,27.4,5,14918.77,23,1,0
+Website,Enterprise,Neutral,55.7,4,17165.89,49,5,1
+Website,Startup,Negative,32.2,2,4182.16,57,0,0
+Website,SMB,Neutral,,1,5589.42,76,2,0
+Email Campaign,Enterprise,Positive,76.4,6,,61,3,1
+Referral,Startup,Positive,,1,1186.54,73,0,1
+Website,Startup,No Response,23.4,3,9796.62,41,20,0
+Referral,SMB,Neutral,74.7,4,8474.47,37,0,1
+Cold Call,Individual,Neutral,55.8,6,2176.74,70,0,0
+Website,SMB,No Response,44.1,4,8560.31,55,2,0
+Social Media,Startup,Neutral,72.4,7,4979.88,36,13,1
+Website,Enterprise,Neutral,52.3,2,15896.09,40,2,0
+Partner,Startup,Negative,30.4,7,4852.01,50,7,0
+Website,Individual,No Response,96.7,4,1122.0,56,2,0
+Trade Show,Startup,No Response,,7,4251.09,33,5,0
+Trade Show,SMB,No Response,54.2,3,4211.33,14,3,0
+Partner,Startup,Negative,47.1,5,6022.48,80,6,0
+Social Media,SMB,Positive,82.0,3,4250.91,27,10,0
+Social Media,Startup,Positive,44.5,4,7664.5,15,3,1
+Email Campaign,Startup,Positive,22.0,3,2024.33,23,14,0
+Social Media,Individual,Neutral,41.1,0,1034.61,78,9,0
+Website,SMB,No Response,85.2,2,10152.03,15,9,0
+Cold Call,Enterprise,No Response,74.3,4,40770.74,63,6,0
+Cold Call,SMB,Neutral,50.4,4,8472.41,37,0,0
+Trade Show,Enterprise,Positive,86.2,5,55985.85,55,10,1
+Cold Call,SMB,No Response,,4,13548.18,65,10,0
+Referral,SMB,Negative,50.1,7,10765.61,20,0,1
+Email Campaign,Startup,Neutral,52.3,5,5439.67,36,9,1
+Referral,Enterprise,Positive,63.2,6,40793.95,71,6,1
+Website,Enterprise,Neutral,37.7,5,17792.42,88,4,0
+Cold Call,Enterprise,Neutral,56.1,6,22199.2,76,1,0
+,Individual,Positive,62.8,6,1431.42,27,2,1
+Website,Startup,Neutral,18.9,4,2367.67,22,4,0
+Referral,Enterprise,No Response,51.8,7,21791.36,85,1,1
+Referral,Enterprise,Neutral,49.3,4,25030.41,62,0,0
+Referral,SMB,Neutral,78.6,7,9174.53,18,6,1
+Referral,SMB,Positive,15.4,3,7074.88,58,8,0
+Email Campaign,SMB,Negative,47.6,3,6449.67,29,1,0
+Referral,SMB,Neutral,45.4,3,14013.83,14,3,1
+Partner,Individual,Neutral,77.1,7,1822.44,15,15,1
+Trade Show,SMB,Positive,55.0,3,10543.14,34,15,0
+Cold Call,Startup,,95.5,3,2682.64,22,4,0
+Referral,Enterprise,Negative,70.6,4,72240.75,70,1,0
+Cold Call,Individual,Positive,47.0,9,833.26,14,4,0
+Trade Show,Individual,Positive,61.3,4,1077.88,17,0,0
+Email Campaign,Startup,Positive,48.2,6,2319.47,56,14,1
+Social Media,SMB,No Response,74.9,5,,39,1,0
+Cold Call,Enterprise,Negative,26.7,1,28036.01,18,5,0
+Email Campaign,Startup,Neutral,37.9,4,1596.19,7,4,0
+Referral,Startup,Neutral,66.0,3,2437.94,8,3,1
+Social Media,Enterprise,No Response,83.0,2,50718.83,26,1,0
+Website,SMB,No Response,7.6,0,9139.92,24,1,0
+Email Campaign,SMB,Positive,86.2,3,10682.29,52,3,0
+Trade Show,Startup,Positive,52.9,4,4888.09,61,11,0
+Website,Startup,Neutral,14.6,5,5456.54,15,2,0
+Email Campaign,Startup,No Response,2.0,5,2795.12,39,3,0
+Website,Startup,No Response,22.4,4,10030.81,42,0,0
+Social Media,SMB,No Response,55.6,8,27521.07,14,2,0
+Website,SMB,No Response,54.6,6,4011.29,44,11,0
+Partner,Enterprise,Positive,69.9,6,39255.79,6,0,1
+Website,Startup,Neutral,43.9,3,3017.46,28,0,0
+Partner,SMB,Positive,31.6,3,13021.27,65,11,0
+Social Media,SMB,Negative,46.9,5,6888.02,22,6,0
+Email Campaign,SMB,No Response,56.7,8,8635.38,63,2,0
+Social Media,Enterprise,Neutral,61.1,1,41781.08,10,10,0
+Social Media,SMB,Positive,38.6,4,5782.87,42,1,0
+Partner,Enterprise,No Response,75.8,8,14723.35,81,2,1
+Website,Enterprise,No Response,42.3,4,16251.18,47,6,1
+,Startup,No Response,36.9,3,7255.38,73,2,0
+,SMB,Positive,44.1,3,1891.56,22,5,1
+Email Campaign,SMB,Negative,79.6,3,6730.91,17,0,1
+Website,SMB,No Response,53.1,5,16235.38,44,27,0
+Email Campaign,Startup,No Response,40.7,1,3757.28,23,0,0
+Email Campaign,SMB,No Response,76.4,4,13195.09,65,8,0
+Cold Call,Startup,Negative,100.0,2,1759.58,32,1,0
+,Individual,Negative,60.6,4,1688.1,69,14,0
+,Startup,No Response,83.1,5,2028.96,4,3,0
+Social Media,SMB,Neutral,78.8,12,5636.09,31,8,1
+Cold Call,Startup,Neutral,42.7,4,1917.49,22,13,0
+Email Campaign,SMB,No Response,56.6,8,13459.35,61,3,0
+Partner,SMB,,27.8,6,11456.07,19,0,0
+Website,SMB,Positive,51.5,3,6492.39,44,6,0
+Website,SMB,Positive,42.2,5,9459.83,33,8,0
+Website,Enterprise,Negative,47.1,6,28780.64,66,6,0
+Email Campaign,SMB,Negative,39.5,4,,33,1,0
+Referral,Enterprise,Negative,49.7,3,,62,1,0
+Social Media,SMB,Neutral,67.7,5,5734.06,8,3,1
+Email Campaign,SMB,No Response,53.4,2,5589.27,67,2,0
+Referral,Individual,No Response,15.0,4,1592.16,57,0,0
+Trade Show,Enterprise,Neutral,39.6,2,65557.99,15,0,0
+Social Media,Startup,Positive,22.6,3,4271.28,10,6,0
+Referral,SMB,Negative,61.4,4,5004.24,29,2,0
+Referral,Enterprise,Positive,67.1,4,98500.44,88,2,0
+Referral,SMB,No Response,61.6,2,2785.16,24,2,0
+Website,Enterprise,No Response,38.7,3,39169.24,43,4,0
+Website,Enterprise,No Response,61.4,5,59973.94,40,1,0
+Partner,SMB,,,2,6680.83,27,0,1
+Cold Call,SMB,No Response,31.0,5,6878.11,42,0,0
+Referral,SMB,Positive,72.3,1,11195.78,16,3,0
+Social Media,Enterprise,No Response,74.0,6,14108.34,60,0,0
+Cold Call,Enterprise,Positive,76.9,5,123692.93,15,4,0
+Partner,Enterprise,No Response,42.6,4,13717.18,51,3,1
+Social Media,SMB,No Response,81.9,2,3870.31,29,0,0
+Cold Call,SMB,Positive,,6,9427.86,52,15,0
+Referral,SMB,Positive,70.4,4,13514.39,49,7,1
+Partner,Enterprise,No Response,44.8,5,28301.6,57,23,0
+Email Campaign,Enterprise,Positive,51.1,5,28464.49,54,6,1
+Partner,Individual,Positive,2.7,4,618.93,25,0,0
+Website,Enterprise,Neutral,49.4,5,38712.88,53,1,1
+Trade Show,Enterprise,Negative,58.0,7,29702.93,21,7,0
+Email Campaign,Enterprise,Neutral,47.0,3,28635.47,35,4,0
+Website,Individual,Neutral,94.6,4,1437.68,20,1,1
+Email Campaign,SMB,Negative,30.4,3,12598.61,48,1,0
+Email Campaign,SMB,Neutral,43.6,6,9996.98,70,4,0
+Website,Individual,Neutral,36.1,1,2494.89,54,9,0
+Cold Call,Enterprise,Neutral,43.6,5,,9,5,0
+Social Media,Individual,Neutral,78.7,3,1332.37,7,1,1
+Referral,Enterprise,Neutral,88.5,6,47714.59,29,5,1
+Cold Call,Startup,No Response,,4,4960.41,53,11,0
+Cold Call,SMB,Positive,40.1,8,6659.21,25,0,1
+Referral,SMB,No Response,,4,5446.39,89,31,0
+Trade Show,Individual,Positive,84.7,4,2067.85,53,8,1
+Social Media,Enterprise,Neutral,80.7,7,48813.28,80,0,1
+Website,Individual,,53.7,2,960.8,83,4,0
+Partner,SMB,Neutral,25.3,2,16376.95,9,9,0
+Trade Show,Startup,No Response,27.3,3,2954.03,79,6,0
+Referral,Individual,Neutral,59.8,6,883.6,5,1,1
+Social Media,Enterprise,Positive,68.1,5,74817.33,10,1,1
+Website,Individual,Positive,10.5,4,1639.73,49,1,0
+Partner,SMB,No Response,48.9,2,4400.47,49,1,0
+Email Campaign,Startup,Positive,91.6,2,7371.99,58,3,0
+Email Campaign,Enterprise,No Response,51.2,2,51169.75,4,4,1
+Website,SMB,Neutral,88.8,4,,10,7,1
+Trade Show,Startup,Positive,70.3,7,4594.41,71,2,0
+Website,SMB,No Response,32.1,2,11467.04,53,6,0
+Website,Enterprise,Neutral,49.6,4,17128.36,34,2,1
+Website,SMB,Positive,53.2,7,15247.63,17,1,1
+Social Media,Startup,Negative,35.0,1,4098.85,20,1,0
+Website,Enterprise,Positive,34.7,6,29380.01,28,3,1
+Trade Show,Startup,Neutral,89.1,8,9726.06,44,2,0
+Email Campaign,Individual,Neutral,34.5,7,1412.39,73,7,0
+Website,Enterprise,Neutral,79.7,2,49499.64,39,2,0
+Website,Enterprise,No Response,46.4,3,132758.6,39,11,0
+Website,Startup,Positive,55.4,5,5176.9,84,6,0
+Email Campaign,Enterprise,Negative,68.4,3,31756.07,9,0,0
+Social Media,SMB,No Response,42.8,1,8046.4,3,3,0
+Website,Startup,Negative,68.5,3,,89,1,0
+Trade Show,SMB,No Response,11.0,6,10189.26,85,1,0
+Website,SMB,Negative,65.7,6,16329.42,36,3,0
+Social Media,Startup,No Response,2.0,6,3799.13,21,0,0
+Partner,SMB,Neutral,51.0,3,8271.56,11,1,1
+Social Media,Enterprise,Neutral,74.8,2,29037.28,13,7,0
+Email Campaign,SMB,No Response,69.7,7,11573.9,80,9,0
+Social Media,Individual,Neutral,27.4,5,1299.5,67,19,0
+Website,Startup,No Response,30.3,6,3461.93,76,11,0
+Website,SMB,Positive,40.8,4,14188.12,47,4,0
+Website,SMB,No Response,60.1,4,11303.37,59,25,0
+Cold Call,Enterprise,Positive,11.3,2,18134.07,80,21,0
+Social Media,SMB,Negative,55.7,4,4723.49,32,9,0
+Email Campaign,Enterprise,Positive,62.9,5,17395.79,49,7,1
+Trade Show,Individual,Positive,49.8,4,1493.39,26,5,0
+Website,Enterprise,No Response,67.6,5,39108.39,45,0,1
+Social Media,Startup,No Response,60.9,4,2958.41,19,13,0
+Website,Enterprise,No Response,44.1,6,23794.34,19,19,0
+Referral,SMB,Negative,13.4,3,11955.99,32,4,0
+Email Campaign,SMB,Positive,58.9,2,6281.38,85,2,1
+Partner,SMB,No Response,35.0,6,10450.9,25,0,1
+Email Campaign,Startup,Neutral,43.3,5,9175.07,60,1,1
+Website,Individual,Neutral,66.5,3,801.7,51,7,0
+Email Campaign,Individual,Neutral,87.2,2,930.51,54,6,0
+Website,Enterprise,Positive,55.2,3,13341.48,12,6,1
+,Startup,Neutral,68.2,7,2180.17,71,5,0
+Email Campaign,Enterprise,No Response,24.2,8,15912.95,70,1,0
+,Individual,Positive,61.4,3,2161.79,10,6,0
+Website,SMB,Negative,54.7,1,3896.88,36,6,1
+Website,SMB,Neutral,83.0,1,8451.41,78,0,0
+Partner,Enterprise,Positive,44.1,6,27135.12,22,4,1
+Cold Call,Enterprise,No Response,50.7,4,51507.05,45,7,0
+Social Media,SMB,Positive,79.3,5,11174.73,74,4,0
+Email Campaign,Individual,Positive,54.0,5,1874.89,72,9,0
+Email Campaign,Startup,No Response,31.6,6,16844.37,35,1,0
+Website,Individual,Positive,100.0,4,1880.28,64,4,1
+Partner,Enterprise,Positive,32.3,1,72106.69,83,17,0
+Referral,SMB,No Response,54.6,4,14898.45,41,6,1
+Email Campaign,SMB,Positive,63.6,3,6223.93,87,10,1
+Email Campaign,SMB,No Response,61.9,2,6514.87,69,9,0
+Email Campaign,SMB,No Response,51.8,6,25090.51,58,9,0
+Partner,SMB,Positive,51.9,6,19018.59,65,1,1
+Website,SMB,Neutral,50.8,0,4986.41,17,1,1
+Cold Call,Enterprise,Positive,31.4,6,60573.05,1,0,1
+Referral,SMB,No Response,100.0,3,4371.95,74,3,0
+Cold Call,Startup,Positive,,3,2082.99,64,1,0
+Website,Enterprise,Negative,69.1,4,32605.06,84,2,1
+Website,Individual,Positive,48.6,4,,46,6,0
+Referral,SMB,No Response,48.2,3,11394.27,35,3,0
+Referral,Startup,Positive,46.0,5,,75,3,0
+Cold Call,Startup,Positive,21.9,1,2008.2,84,0,0
+Email Campaign,Startup,Neutral,52.5,3,3988.43,73,8,0
+Email Campaign,Startup,Neutral,47.0,5,2842.46,74,5,0
+Referral,Individual,Negative,81.8,4,1018.35,16,1,0
+Referral,SMB,,29.7,5,3775.99,78,8,0
+Website,SMB,Positive,43.3,6,10568.74,2,2,1
+Email Campaign,Enterprise,Neutral,36.2,3,16171.25,68,1,0
+Referral,SMB,Neutral,87.7,5,5471.73,18,1,1
+Website,Enterprise,Negative,36.9,7,39051.46,4,4,0
+Referral,SMB,Negative,68.4,5,6501.73,66,2,1
+Cold Call,Enterprise,Negative,77.3,3,31156.47,31,1,0
+Website,SMB,Positive,52.8,2,,78,3,0
+Email Campaign,Enterprise,Neutral,25.7,8,45455.3,26,2,1
+Email Campaign,SMB,No Response,26.0,7,1809.27,63,2,0
+Email Campaign,Startup,Neutral,74.9,7,3692.05,58,1,0
+Email Campaign,Startup,No Response,28.3,2,,74,6,0
+Email Campaign,SMB,Positive,64.6,8,7195.12,77,13,0
+Referral,SMB,Neutral,58.5,6,13500.06,53,2,0
+Social Media,SMB,Negative,64.3,5,20126.49,31,4,0
+Cold Call,SMB,Positive,66.4,6,3810.39,46,1,0
+Cold Call,Startup,Negative,35.5,4,2481.01,54,2,0
+Email Campaign,Enterprise,Neutral,34.5,3,70063.89,87,14,0
+,Individual,Positive,71.7,4,2369.28,16,1,1
+Cold Call,Enterprise,Positive,42.2,6,31112.17,8,2,1
+Social Media,Startup,Positive,2.0,3,2445.86,42,1,0
+Trade Show,SMB,Neutral,70.3,5,14451.32,38,1,1
+Partner,SMB,Positive,33.2,2,15602.48,81,8,1
+Cold Call,Startup,No Response,66.3,4,2472.91,25,14,0
+Cold Call,Enterprise,Negative,86.6,2,40680.38,14,5,0
+Social Media,Startup,Neutral,56.4,4,2718.27,11,0,0
+Referral,SMB,,77.9,8,17723.58,80,1,1
+Social Media,Enterprise,Neutral,59.4,6,81814.07,54,1,0
+Cold Call,Enterprise,No Response,90.9,2,49506.88,87,5,0
+Website,Startup,No Response,32.6,4,7801.6,24,0,0
+Website,SMB,Positive,55.8,4,9033.36,8,8,0
+Trade Show,Individual,Neutral,70.8,2,1034.86,42,0,1
+Website,Startup,Neutral,51.8,2,5687.56,16,0,0
+Referral,Startup,Neutral,81.3,6,4028.08,13,0,0
+Referral,SMB,Positive,46.5,8,9611.77,79,10,0
+Website,Startup,Negative,100.0,3,1950.81,35,1,1
+Referral,Individual,Positive,100.0,5,2157.96,7,7,1
+Social Media,Enterprise,Positive,62.2,4,24767.21,18,6,1
+Website,SMB,Positive,68.2,5,4943.1,33,1,0
+Social Media,Enterprise,Neutral,82.2,3,15095.87,80,3,0
+Trade Show,SMB,Neutral,29.9,3,4995.07,57,8,0
+Referral,Startup,Positive,27.1,2,3589.15,47,2,1
+Website,SMB,Neutral,83.6,2,17525.13,52,1,0
+Email Campaign,SMB,No Response,62.0,1,,72,2,1
+Website,SMB,Neutral,51.0,5,2447.13,18,16,0
+Referral,Enterprise,Negative,56.2,6,38324.43,44,6,0
+Partner,SMB,Neutral,3.5,1,6354.07,35,6,0
+Partner,Startup,Positive,,3,11095.36,4,4,0
+Social Media,SMB,Negative,39.4,5,7463.46,50,7,0
+Referral,SMB,No Response,76.2,8,5048.01,62,0,1
+Email Campaign,Startup,Neutral,77.9,5,2576.57,60,8,0
+Email Campaign,Enterprise,No Response,68.7,3,36522.94,5,1,1
+Referral,SMB,Neutral,,6,9597.36,36,6,1
+Email Campaign,Enterprise,Neutral,23.1,2,12122.73,36,0,0
+Website,Individual,No Response,69.0,2,2133.35,14,5,0
+Website,Startup,No Response,69.8,7,8193.42,49,1,1
+Cold Call,SMB,Neutral,83.4,4,14911.11,48,2,0
+Website,Enterprise,No Response,100.0,5,39374.43,70,1,1
+Website,Enterprise,Neutral,18.8,2,,68,1,1
+Social Media,Startup,Positive,47.5,5,2466.35,80,7,0
+Partner,SMB,Negative,39.7,4,5567.11,38,1,0
+Cold Call,Individual,Neutral,59.8,3,5568.27,19,7,0
+Social Media,Startup,No Response,56.3,5,3561.37,49,4,0
+Partner,SMB,No Response,50.9,3,13176.92,60,0,1
+Website,Startup,,78.6,7,4745.49,30,0,0
+Cold Call,Individual,Neutral,31.8,4,1725.43,42,9,0
+Referral,SMB,Negative,33.1,4,14541.1,82,6,0
+Website,Startup,No Response,33.5,7,2907.21,69,3,0
+,Individual,No Response,48.1,1,1025.31,55,2,0
+Cold Call,SMB,Neutral,29.0,3,11334.09,84,3,0
+Cold Call,Individual,Neutral,54.9,7,2155.93,2,2,1
+Website,Enterprise,Positive,52.4,3,78414.31,48,15,0
+Website,Startup,Neutral,38.7,1,3055.0,24,4,0
+Trade Show,Startup,Positive,75.2,7,4678.4,26,1,1
+Website,SMB,No Response,54.7,6,6055.99,70,4,0
+Website,SMB,Negative,79.4,4,15036.43,72,18,0
+Referral,SMB,Neutral,,3,6484.69,44,3,1
+Cold Call,Enterprise,Neutral,55.5,6,,47,16,0
+Email Campaign,Enterprise,No Response,43.6,6,40513.99,54,15,0
+Cold Call,SMB,Positive,55.8,1,5161.09,79,1,1
+Website,SMB,Negative,71.7,2,5410.44,2,2,0
+Website,SMB,Neutral,47.0,3,11402.37,51,8,1
+Trade Show,SMB,Positive,,4,4626.29,7,0,0
+Email Campaign,Individual,Positive,38.1,3,1709.95,84,24,0
+Email Campaign,SMB,Negative,72.7,3,9573.71,22,2,0
+Email Campaign,SMB,Positive,43.2,4,5717.73,2,2,0
+Social Media,SMB,No Response,74.7,7,8030.91,73,6,0
+,Enterprise,Positive,57.3,7,39564.1,66,0,0
+Referral,Startup,Positive,89.5,5,7191.88,81,1,1
+Cold Call,SMB,Negative,30.6,5,18588.37,31,5,0
+Referral,Enterprise,Positive,23.5,2,,25,1,0
+Trade Show,Individual,Positive,42.4,2,857.17,60,6,0
+Cold Call,Startup,Neutral,25.5,2,4625.42,85,6,0
+Social Media,Startup,Negative,25.6,2,2686.17,84,0,0
+Trade Show,Individual,Neutral,69.7,0,2399.12,36,8,0
+Cold Call,Individual,Positive,55.9,7,1469.26,59,7,0
+Trade Show,SMB,Negative,45.4,6,7161.2,74,1,0
+Email Campaign,SMB,No Response,47.5,3,3902.24,67,4,0
+Trade Show,SMB,No Response,42.9,2,8845.36,54,2,0
+Referral,SMB,No Response,92.3,7,6860.13,15,1,1
+Cold Call,Enterprise,No Response,39.8,0,44605.12,57,5,0
+Cold Call,Enterprise,Neutral,26.9,5,34983.22,16,4,1
+Website,Startup,Neutral,73.5,2,6210.68,41,14,0
+Referral,Startup,No Response,51.3,7,4103.47,52,6,0
+Trade Show,Startup,No Response,100.0,4,2852.33,3,0,1
+Email Campaign,SMB,Negative,44.4,7,23089.85,39,2,0
+Website,Enterprise,Neutral,74.6,1,14583.99,28,2,1
+Referral,SMB,Neutral,79.8,2,6675.64,10,6,0
+Website,SMB,Neutral,44.5,4,10595.35,58,16,0
+Website,Individual,No Response,,4,1026.92,65,9,0
+Partner,Individual,Neutral,72.3,1,1041.35,80,12,0
+Cold Call,Individual,No Response,68.6,1,1360.86,63,3,0
+Referral,Startup,No Response,,6,3317.41,17,0,1
+Email Campaign,Individual,Positive,31.2,6,838.4,9,1,0
+Website,SMB,Neutral,2.0,4,6126.9,74,0,0
+Referral,Enterprise,No Response,69.1,2,37263.24,5,0,1
+Email Campaign,Enterprise,Negative,50.2,4,52510.42,34,1,0
+Email Campaign,SMB,Neutral,52.4,3,8210.05,34,7,0
+Partner,SMB,Neutral,18.8,4,17205.1,17,13,0
+Email Campaign,Enterprise,Neutral,31.8,8,37767.27,57,0,1
+Cold Call,Individual,Neutral,45.5,1,1798.04,69,2,0
+Social Media,Enterprise,Positive,41.2,4,53105.18,80,6,0
+Trade Show,Individual,Negative,58.6,4,1200.98,42,0,0
+Social Media,Startup,Negative,68.8,3,,39,1,0
+Partner,Startup,Neutral,100.0,6,5253.46,19,6,0
+Social Media,Startup,Neutral,55.6,3,18003.36,8,2,0
+Trade Show,SMB,Positive,80.5,1,,75,12,0
+Website,Startup,No Response,37.7,4,6687.02,75,12,0
+Social Media,Enterprise,Neutral,19.2,4,42270.96,88,4,0
+Cold Call,Individual,No Response,48.2,2,1543.6,12,0,0
+Cold Call,SMB,Positive,20.9,4,9400.93,38,0,0
+Email Campaign,SMB,No Response,56.3,8,7877.97,57,2,0
+Partner,Startup,Neutral,38.8,7,2607.97,79,0,1
+Partner,Startup,No Response,13.0,4,4079.32,37,1,0
+Referral,SMB,No Response,94.2,6,14345.97,13,6,1
+Social Media,Startup,Positive,44.2,3,1426.62,81,8,0
+Social Media,Enterprise,Neutral,20.0,3,36308.76,8,8,0
+Referral,Startup,No Response,75.8,5,5097.56,63,13,0
+Website,SMB,No Response,40.0,1,6500.65,33,0,0
+Website,SMB,Positive,80.0,3,3331.64,1,1,0
+Social Media,Enterprise,Neutral,39.9,3,23878.58,47,1,0
+Cold Call,SMB,Neutral,44.1,2,8364.53,34,0,0
+Partner,SMB,No Response,63.6,4,16593.25,39,17,0
+Cold Call,SMB,No Response,69.1,5,6117.83,17,0,0
+Partner,Enterprise,Positive,72.9,7,34647.73,60,7,0
+Referral,Enterprise,,54.0,11,17133.13,26,16,0
+Social Media,SMB,No Response,67.6,0,14687.91,14,13,0
+Website,Enterprise,No Response,72.4,3,48517.57,36,0,1
+Cold Call,Startup,Positive,60.4,8,5536.32,17,2,0
+Social Media,Individual,Neutral,52.9,4,960.6,49,0,0
+Partner,SMB,Neutral,24.2,3,14595.21,48,9,0
+Social Media,Individual,Positive,69.2,2,2260.5,72,5,0
+Website,Enterprise,Neutral,56.9,1,20083.39,88,2,0
+Referral,Enterprise,Positive,46.9,6,24605.51,8,0,1
+Website,Startup,Positive,84.1,4,4878.38,4,4,0
+Website,Startup,,,4,3082.22,40,2,1
+Email Campaign,Startup,Positive,92.2,1,3687.92,6,0,1
+Email Campaign,Enterprise,No Response,55.5,1,18527.7,76,9,0
+Social Media,Startup,Positive,63.0,1,1973.59,72,0,0
+,SMB,Neutral,47.3,11,16779.86,39,0,0
+Social Media,SMB,Neutral,19.3,2,5445.43,86,6,0
+Social Media,Enterprise,No Response,52.9,1,22344.64,47,9,0
+Website,Individual,No Response,63.4,4,730.81,49,0,0
+Website,Enterprise,Neutral,70.9,3,57268.38,70,3,1
+Email Campaign,Startup,No Response,51.6,2,,50,2,1
+Trade Show,Startup,Positive,7.8,7,8187.36,64,0,0
+Website,Startup,No Response,,1,4188.23,22,5,0
+Cold Call,Startup,Positive,100.0,9,4340.61,46,0,1
+Email Campaign,Startup,Neutral,32.0,2,6348.56,73,4,0
+Website,Enterprise,Positive,87.4,3,53498.24,87,1,0
+Referral,Enterprise,Negative,35.5,3,25757.81,18,6,0
+Trade Show,SMB,,52.0,3,6781.57,4,4,0
+Email Campaign,SMB,No Response,69.8,4,4494.87,53,7,0
+Website,Enterprise,Neutral,38.0,4,46874.08,5,3,1
+Trade Show,Enterprise,,91.0,6,30577.36,61,1,1
+Referral,SMB,Positive,57.7,6,9599.81,39,0,1
+Trade Show,Enterprise,Negative,66.1,5,13285.46,72,17,0
+Referral,Enterprise,No Response,50.1,2,30279.62,15,1,0
+Email Campaign,Individual,Positive,70.5,5,1675.22,5,0,0
+Referral,SMB,No Response,90.7,3,12751.09,20,15,1
+Referral,Individual,Neutral,53.1,4,1435.07,6,1,1
+Trade Show,Individual,Positive,94.1,3,1273.78,14,10,0
+Website,Enterprise,Neutral,42.5,4,22002.24,68,0,0
+Website,Startup,Positive,72.8,3,,62,17,0
+Referral,SMB,Positive,66.8,3,9312.6,56,1,1
+Email Campaign,Startup,No Response,32.5,7,6681.95,38,0,0
+Social Media,Enterprise,Positive,60.7,3,45186.55,20,1,1
+Partner,Enterprise,Negative,56.2,4,13772.76,75,18,0
+Referral,Enterprise,No Response,37.2,6,56751.01,78,1,0
+Referral,SMB,No Response,63.9,4,15077.71,23,7,1
+Website,Individual,No Response,59.2,3,1281.8,80,5,0
+Email Campaign,Startup,Negative,54.4,6,3145.02,56,0,0
+Partner,Startup,Neutral,54.5,3,3796.33,31,4,0
+Email Campaign,Individual,,54.0,5,2493.45,19,4,0
+Email Campaign,Startup,Neutral,47.9,3,2871.67,53,1,0
+Referral,Enterprise,Negative,59.1,4,81968.68,2,2,0
+Trade Show,Individual,Positive,41.8,7,1597.47,29,2,0
+Cold Call,SMB,Neutral,100.0,3,16496.88,62,4,0
+Website,Enterprise,No Response,25.0,5,38314.66,45,2,0
+Referral,SMB,Neutral,43.1,4,13023.16,13,1,1
+Website,Individual,Negative,44.9,4,1741.65,15,1,0
+Website,SMB,Neutral,100.0,3,,62,5,1
+Website,SMB,Positive,27.0,5,12497.52,75,0,0
+Cold Call,Enterprise,No Response,65.4,5,36782.71,62,13,0
+Email Campaign,Enterprise,Neutral,61.5,6,25657.48,14,10,1
+Referral,Enterprise,Positive,63.3,6,20453.95,60,0,1
+Cold Call,Startup,Positive,83.2,5,2596.16,25,1,1
+Partner,Individual,Positive,82.7,4,3245.96,53,6,1
+Social Media,Enterprise,No Response,46.1,3,21090.64,53,0,0
+Cold Call,SMB,Negative,60.3,0,7242.31,79,0,0
+Referral,Enterprise,Neutral,15.0,8,27026.74,74,2,0
+Trade Show,Enterprise,Positive,58.2,2,43754.13,7,7,1
+Website,SMB,Neutral,38.5,5,10356.22,1,1,0
+Referral,Startup,No Response,51.9,5,3410.09,83,0,1
+Trade Show,Startup,No Response,18.9,4,1663.85,28,4,0
+Cold Call,SMB,Neutral,64.9,0,19432.74,6,6,0
+Social Media,SMB,Positive,18.7,3,8688.92,18,5,0
+Email Campaign,Enterprise,Negative,59.3,3,9435.09,45,1,0
+Email Campaign,Enterprise,No Response,,5,39440.58,80,0,0
+Referral,Individual,Positive,37.3,3,799.31,83,29,0
+Website,Startup,No Response,81.4,4,4656.75,59,2,0
+Referral,Individual,Positive,68.9,8,1086.31,24,3,1
+Website,Individual,Positive,81.3,5,2887.2,64,4,1
+,Startup,No Response,90.3,4,5881.29,75,21,0
+Referral,Individual,Neutral,39.0,2,1941.5,37,23,0
+,SMB,Neutral,89.0,4,5768.25,53,2,1
+Social Media,Enterprise,Negative,23.8,2,35565.97,44,13,0
+Social Media,Enterprise,No Response,72.4,3,33973.47,77,0,1
+Cold Call,Enterprise,Positive,45.1,3,15351.5,55,8,0
+Cold Call,Enterprise,No Response,35.5,3,29462.35,5,3,0
+Partner,SMB,,69.5,3,14664.74,78,13,0
+Email Campaign,Startup,Neutral,76.8,3,3541.94,50,8,0
+Social Media,Startup,Negative,76.1,5,3323.53,39,5,1
+Trade Show,SMB,No Response,60.7,2,5649.45,17,0,1
+,Enterprise,,58.9,8,26456.49,63,0,1
+Website,Startup,Positive,67.6,8,2652.42,2,2,1
+Email Campaign,SMB,No Response,62.7,10,8250.47,16,0,1
+Website,Enterprise,Negative,67.9,5,30651.11,62,4,0
+Email Campaign,SMB,Positive,60.5,5,6041.91,25,0,1
+Partner,SMB,Positive,74.5,5,8069.59,67,6,1
+Cold Call,SMB,No Response,20.2,5,7463.7,24,2,0
+Cold Call,Startup,Positive,53.1,5,2728.13,66,3,1
+Website,Startup,Positive,25.6,4,2658.12,61,8,0
+Partner,Startup,,62.1,4,12085.84,65,3,1
+Website,Enterprise,No Response,92.1,5,80413.08,66,8,0
+Website,Startup,Negative,45.6,2,4491.15,72,0,0
+Website,Startup,No Response,58.8,4,1260.01,33,4,1
+Website,Enterprise,Neutral,,2,31361.86,42,1,0
+Cold Call,Startup,Negative,10.5,1,3927.28,7,1,0
+Cold Call,SMB,Neutral,44.5,6,11082.28,31,4,0
+Referral,SMB,Positive,,9,7891.32,41,6,1
+Website,Enterprise,Negative,2.0,4,12402.71,69,5,0
+Website,SMB,No Response,34.5,1,7204.51,81,6,0
+Referral,Enterprise,Negative,80.2,8,49843.94,60,13,0
+Website,Enterprise,Positive,78.1,6,24873.19,12,10,1
+Email Campaign,Enterprise,Negative,64.2,4,28477.14,18,2,1
+Website,Individual,No Response,75.4,4,778.17,48,1,0
+Referral,SMB,No Response,60.7,6,5820.69,39,5,0
+Referral,SMB,Negative,68.2,3,39254.56,83,2,0
+Referral,SMB,Neutral,49.1,7,2975.73,17,2,1
+Website,Individual,No Response,58.5,4,3403.57,51,4,0
+Website,SMB,No Response,42.1,7,7089.76,70,17,0
+Trade Show,Individual,No Response,83.8,7,1047.19,39,3,0
+Website,SMB,Negative,89.5,6,4398.1,22,8,0
+Cold Call,Enterprise,No Response,86.4,6,19054.02,12,0,1
+Cold Call,SMB,Positive,47.0,4,11818.35,56,9,0
+Referral,SMB,Positive,35.0,8,7342.16,57,11,1
+Cold Call,Startup,Negative,84.1,6,2501.4,66,9,0
+Social Media,Individual,Negative,68.0,8,1492.81,75,4,0
+Trade Show,SMB,Negative,63.2,2,6834.76,89,0,0
+Referral,Individual,Positive,42.1,2,762.47,17,0,0
+Referral,SMB,Neutral,65.4,9,13519.55,39,0,1
+Website,SMB,No Response,32.1,5,10113.46,29,19,0
+Cold Call,SMB,No Response,69.9,7,10976.06,78,0,0
+Email Campaign,Enterprise,Positive,86.3,1,16540.51,11,11,0
+Website,Startup,No Response,91.9,7,1823.06,60,1,0
+Referral,Enterprise,Positive,71.6,4,52540.31,29,10,1
+Partner,SMB,Neutral,25.6,4,6920.95,1,1,0
+Website,SMB,Positive,60.3,4,12717.16,54,16,0
+Cold Call,Enterprise,Positive,100.0,5,17103.75,35,1,1
+Email Campaign,Enterprise,Positive,36.9,1,47664.66,62,1,0
+Website,Startup,Negative,54.7,12,4613.67,36,3,0
+Website,Enterprise,No Response,,5,15777.58,17,1,1
+Website,SMB,Negative,69.6,7,9310.15,11,2,0
+Trade Show,SMB,Neutral,100.0,5,4130.41,17,16,0
+Website,Enterprise,Neutral,39.9,10,57395.74,39,4,0
+Website,Enterprise,Neutral,34.2,1,17027.8,24,2,0
+Website,Startup,No Response,82.9,4,2039.78,11,1,1
+Website,Individual,Neutral,29.7,3,1037.26,29,22,0
+,Enterprise,No Response,51.7,3,11482.2,75,7,0
+Website,Individual,No Response,54.6,9,3358.21,75,3,0
+Email Campaign,SMB,Negative,78.8,4,15385.54,33,4,0
+Email Campaign,Startup,Positive,69.5,3,3894.05,47,0,1
+Trade Show,Startup,Neutral,66.1,3,1453.14,17,5,1
+Website,Startup,Positive,47.1,2,3273.92,37,6,0
+Trade Show,Startup,Positive,82.7,4,3553.73,54,3,1
+Email Campaign,SMB,No Response,100.0,5,6730.12,2,0,1
+Website,SMB,Neutral,71.2,6,7884.54,77,1,0
+Social Media,SMB,No Response,58.2,5,,81,9,0
+Trade Show,Enterprise,Positive,27.4,3,37853.02,84,2,0
+Website,Startup,Negative,42.0,4,2599.16,19,13,0
+Trade Show,Enterprise,Negative,51.3,7,18073.16,80,11,0
+Cold Call,SMB,Neutral,44.2,9,8961.71,11,11,0
+Email Campaign,Enterprise,Negative,55.6,6,,79,5,0
+Partner,Enterprise,Positive,95.1,5,66624.83,13,0,1
+Referral,Startup,No Response,83.4,10,5348.25,31,2,1
+Social Media,Startup,Negative,,6,7267.18,85,14,0
+Referral,SMB,No Response,29.4,6,20652.6,45,12,0
+Social Media,Enterprise,No Response,85.4,4,55365.71,20,2,0
+Email Campaign,SMB,Neutral,54.9,5,5684.6,34,0,1
+Website,SMB,No Response,18.0,6,8244.91,30,11,0
+Referral,Startup,No Response,71.7,8,2801.82,83,3,0
+Referral,SMB,Positive,78.6,3,9552.7,37,8,1
+Website,SMB,,2.6,3,8381.17,9,9,0
+Website,SMB,No Response,37.9,5,9188.87,15,13,0
+Referral,Individual,No Response,53.6,6,2538.68,50,1,0
+Website,Startup,Neutral,72.2,5,18577.7,2,2,0
+Website,SMB,,44.7,4,15219.49,22,7,0
+Social Media,SMB,No Response,37.7,1,6041.54,54,1,0
+Email Campaign,Enterprise,Neutral,72.0,1,24364.81,76,8,0
+Social Media,Individual,Neutral,45.7,5,4447.82,9,0,0
+Referral,SMB,No Response,67.9,0,30525.57,31,1,0
+Trade Show,SMB,No Response,31.5,4,12924.53,35,12,0
+Email Campaign,Individual,Neutral,26.2,2,1288.25,77,13,0
+Website,Startup,Neutral,72.6,5,2114.17,70,1,1
+,Enterprise,No Response,61.6,5,54607.85,83,13,0
+Email Campaign,Enterprise,No Response,76.3,8,10858.62,56,2,1
+Website,Enterprise,No Response,44.3,5,24353.55,16,1,0
+Cold Call,SMB,Positive,38.5,3,10087.89,84,9,0
+Partner,Enterprise,No Response,85.9,6,15098.17,68,8,0
+Website,Individual,,22.5,3,1527.73,59,3,0
+Website,Individual,Positive,83.5,7,596.52,32,1,1
+Partner,SMB,No Response,85.1,3,5351.45,71,3,0
+Email Campaign,SMB,No Response,74.9,4,1258.87,36,4,0
+Website,SMB,Neutral,40.9,8,12198.84,29,0,1
+Trade Show,Enterprise,No Response,,4,20910.28,25,4,0
+Trade Show,Startup,Neutral,51.4,2,1180.77,59,13,0
+Cold Call,Enterprise,Positive,27.5,1,13751.94,55,12,0
+Email Campaign,Enterprise,Neutral,34.8,4,,21,10,0
+Referral,SMB,Neutral,70.2,4,7027.96,31,2,0
+Website,Enterprise,No Response,70.3,1,,21,0,1
+Email Campaign,SMB,No Response,32.9,3,6290.4,66,0,0
+Referral,Startup,No Response,70.9,5,3505.48,31,13,0
+Email Campaign,Startup,Positive,66.0,3,3178.0,70,0,1
+Social Media,SMB,Neutral,89.2,5,4155.26,21,6,0
+Website,Startup,Positive,68.5,7,3571.51,36,0,0
+Email Campaign,SMB,No Response,79.3,6,2362.61,3,0,0
+Website,Startup,Positive,66.5,2,3073.92,1,1,1
+Trade Show,SMB,,77.6,4,6742.22,3,3,0
+Website,Enterprise,No Response,27.7,6,37849.93,6,2,0
+Email Campaign,Individual,No Response,53.3,3,1611.62,83,0,0
+Cold Call,SMB,Neutral,55.1,7,2188.67,25,5,0
+Referral,Enterprise,Neutral,50.6,2,24206.89,48,1,1
+Email Campaign,SMB,No Response,65.8,2,3677.81,85,6,0
+Social Media,SMB,Neutral,70.0,7,5166.81,44,2,1
+Email Campaign,SMB,Positive,64.6,3,4048.2,36,1,0
+Social Media,SMB,Negative,52.1,3,16555.39,65,26,0
+Partner,Individual,Neutral,39.8,5,632.34,67,4,0
+Referral,SMB,Neutral,80.1,5,6246.12,9,6,1
+Cold Call,SMB,Positive,63.7,5,6008.85,84,0,0
+Website,SMB,Neutral,33.6,6,8944.34,11,3,0
+Social Media,Startup,,51.7,3,5019.2,31,5,0
+Cold Call,Enterprise,,17.6,6,18025.29,85,11,0
+Referral,Enterprise,Neutral,56.8,4,26586.58,50,1,0
+Website,SMB,Neutral,51.6,1,,51,1,0
+Trade Show,Startup,Negative,43.4,4,6347.04,76,3,0
+Referral,Startup,Negative,90.9,7,4049.66,40,30,0
+Email Campaign,SMB,Positive,30.6,4,2620.21,55,5,0
+Website,Startup,Positive,71.5,7,4570.91,49,0,1
+Partner,SMB,No Response,100.0,6,3651.12,10,10,1
+Website,Enterprise,Negative,,6,54176.43,28,9,0
+Website,Enterprise,Negative,55.3,3,25804.66,69,12,0
+Trade Show,Enterprise,Positive,31.1,3,24542.18,30,0,1
+,SMB,Positive,26.0,7,3973.65,81,2,1
+Website,SMB,Positive,,2,15564.28,86,6,0
+,SMB,No Response,40.9,11,6313.68,69,4,0
+Social Media,SMB,No Response,40.2,2,29564.9,1,1,0
+Trade Show,SMB,Neutral,48.8,1,8260.26,67,22,0
+Referral,Startup,Neutral,53.8,2,5052.31,88,15,0
+Cold Call,Startup,Positive,66.7,3,5677.64,68,2,1
+Social Media,SMB,No Response,28.8,6,9777.75,57,6,0
+Social Media,SMB,Positive,41.0,4,,55,2,1
+Social Media,SMB,No Response,52.5,5,14873.32,45,12,0
+Email Campaign,SMB,No Response,51.7,2,3066.73,23,2,0
+Website,SMB,No Response,96.4,3,12971.68,43,0,1
+Trade Show,SMB,,61.1,6,10651.19,82,0,0
+Trade Show,Startup,No Response,20.5,7,1173.12,8,7,0
+Social Media,Startup,No Response,65.2,9,3753.24,12,7,0
+Website,Enterprise,Positive,68.0,3,36920.36,78,1,0
+Website,SMB,Positive,53.2,4,13326.74,74,0,1
+Social Media,Individual,No Response,29.3,3,1274.1,46,9,0
+Website,Enterprise,Neutral,94.7,8,41687.41,32,1,1
+Partner,Startup,,32.5,2,2060.34,10,2,1
+,Enterprise,Positive,70.5,6,30634.4,60,6,1
+Email Campaign,SMB,Positive,60.4,7,2655.1,48,1,1
+Trade Show,SMB,Neutral,69.2,5,14727.36,72,0,1
+Referral,Enterprise,No Response,93.6,2,29403.95,33,5,1
+,Individual,Positive,68.4,5,1425.1,72,1,1
+Email Campaign,SMB,No Response,43.7,2,10489.9,85,4,0
+Email Campaign,Individual,Neutral,80.3,3,1241.93,15,1,0
+Referral,SMB,Neutral,42.1,3,6679.23,69,8,0
+Email Campaign,Individual,Positive,59.6,5,819.53,55,8,0
+Partner,Individual,No Response,27.6,8,1049.25,37,5,0
+Cold Call,SMB,Negative,33.3,5,5609.68,20,0,0
+Website,Enterprise,Neutral,57.1,7,53047.68,14,8,0
+Referral,Startup,Positive,64.1,1,4558.44,10,6,0
+Referral,SMB,Positive,18.5,1,10186.34,24,2,0
+Website,Individual,Positive,66.9,4,2315.79,46,2,0
+Website,SMB,No Response,38.0,4,13100.15,48,10,0
+Email Campaign,SMB,Positive,84.2,2,18419.05,88,14,0
+Referral,Enterprise,Negative,48.3,5,19417.86,66,1,0
+Partner,Startup,No Response,31.3,6,3492.79,88,12,0
+Website,Individual,Neutral,57.7,4,1803.47,68,8,0
+Website,Enterprise,No Response,35.8,8,28911.28,52,3,0
+Social Media,Startup,Positive,83.9,5,6584.47,73,6,1
+Trade Show,Individual,No Response,56.0,6,1861.84,69,8,0
+Referral,Enterprise,Positive,52.7,4,14638.39,72,0,0
+Website,Enterprise,No Response,69.0,2,13446.53,23,4,1
+Website,Startup,Neutral,33.9,3,3436.59,65,8,0
+Cold Call,Startup,Positive,,4,3159.55,20,1,0
+Cold Call,Enterprise,No Response,65.0,3,20599.35,29,1,1
+Website,Startup,Positive,31.8,5,,63,2,1
+Website,SMB,Positive,31.8,10,7381.99,45,0,0
+,Individual,No Response,74.4,3,2018.54,70,1,0
+Partner,Individual,Neutral,67.6,2,688.01,65,6,1
+Email Campaign,Startup,Negative,,3,2317.51,67,18,0
+Cold Call,SMB,No Response,42.4,1,6715.84,14,14,0
+Website,SMB,No Response,36.1,3,7586.97,10,1,0
+Website,SMB,Neutral,95.1,5,6482.12,23,17,0
+,Enterprise,Positive,75.9,2,56555.33,32,3,1
+Social Media,Startup,Negative,46.7,5,5190.99,73,2,0
+Trade Show,Enterprise,Positive,68.7,7,27491.96,4,2,1
+Trade Show,SMB,Neutral,26.2,2,22745.59,49,1,0
+Partner,Enterprise,Positive,41.2,2,84416.96,70,11,0
+Partner,SMB,Positive,58.3,2,6442.5,33,1,0
+Partner,Enterprise,No Response,65.9,3,13351.58,28,2,0
+Website,Startup,No Response,53.9,7,9893.99,19,0,1
+Website,Startup,No Response,61.5,4,5325.76,39,0,0
+Referral,Enterprise,Negative,57.7,2,31233.06,55,9,0
+Cold Call,Startup,Neutral,52.4,1,5151.05,52,6,1
+Website,Individual,Neutral,49.5,7,1634.96,76,3,1
+Trade Show,SMB,Positive,46.6,4,8183.82,1,1,1
+Email Campaign,Startup,No Response,61.1,2,3278.29,27,0,0
+Cold Call,SMB,Neutral,65.0,8,3578.85,32,15,0
+Website,Enterprise,Neutral,60.4,4,24931.01,35,0,0
+Website,SMB,Positive,30.1,3,9150.98,65,2,1
+Website,Enterprise,No Response,34.0,2,19987.2,9,7,1
+Trade Show,Individual,No Response,64.8,4,2624.7,26,5,0
+Email Campaign,Individual,Negative,88.4,4,1026.22,5,1,0
+Social Media,Startup,Positive,59.4,5,3128.96,51,9,1
+Referral,SMB,Negative,46.9,3,15059.29,86,2,0
+,SMB,Positive,60.9,5,15658.69,87,6,1
+Referral,Individual,Neutral,,3,546.35,5,1,0
+Social Media,SMB,Positive,84.8,1,7311.19,11,7,1
+Social Media,Enterprise,Positive,60.1,2,29544.8,51,6,0
+Website,SMB,Neutral,41.3,6,8604.59,24,24,0
+Partner,SMB,Positive,52.3,6,11256.56,21,6,1
+Website,SMB,,44.4,3,19226.19,61,1,0
+Trade Show,Enterprise,No Response,84.9,3,21085.98,28,0,1
+Website,SMB,No Response,51.6,5,4454.04,54,5,0
+Referral,SMB,No Response,59.4,6,8771.61,4,4,0
+Trade Show,Enterprise,No Response,68.6,5,30221.56,88,9,0
+Website,Enterprise,Positive,39.7,10,42485.58,8,2,1
+Referral,SMB,No Response,60.3,5,11414.63,4,4,1
+Cold Call,Individual,Positive,62.0,3,1319.02,38,4,0
+Website,SMB,Positive,21.8,4,8716.05,79,3,0
+Email Campaign,Startup,,61.6,4,1923.56,57,13,0
+Trade Show,Startup,No Response,55.0,6,8147.03,44,21,0
+Trade Show,SMB,Neutral,58.9,8,9078.42,25,2,1
+Referral,Startup,No Response,56.8,5,4476.27,21,10,0
+Cold Call,Startup,Neutral,61.7,1,3230.76,59,16,0
+Website,SMB,Neutral,85.4,4,10036.99,45,2,1
+Website,Enterprise,Neutral,30.1,5,34950.97,55,1,1
+Website,Enterprise,Positive,48.5,12,52622.77,37,2,1
+Partner,Individual,Neutral,70.7,4,1612.75,27,5,1
+Trade Show,Startup,No Response,66.6,4,1089.11,16,16,0
+Social Media,Individual,Neutral,66.1,2,1337.99,27,0,0
+Cold Call,Individual,Positive,100.0,6,719.4,20,10,0
+Cold Call,Enterprise,No Response,69.5,5,35428.78,44,1,0
+Cold Call,Startup,Neutral,,3,5659.58,26,10,0
+Cold Call,SMB,Positive,49.2,6,7790.12,71,9,0
+Cold Call,Startup,Positive,34.2,6,2950.47,50,3,1
+Website,Enterprise,Neutral,49.1,4,17376.14,28,9,0
+Website,SMB,Neutral,71.7,5,5424.12,8,4,1
+Partner,Startup,No Response,65.0,3,4322.59,11,4,0
+Cold Call,Startup,Positive,64.9,3,,8,3,0
+Partner,SMB,No Response,51.3,5,4717.93,29,0,0
+Website,SMB,Neutral,47.8,4,11697.22,30,3,0
+Cold Call,SMB,No Response,52.0,3,6660.36,5,1,1
+Website,Individual,No Response,71.9,4,2328.93,63,5,0
+Website,SMB,Neutral,74.5,5,18747.82,48,4,0
+Website,SMB,Positive,33.9,4,5593.06,88,3,0
+Website,SMB,Neutral,72.8,5,13488.63,79,10,0
+Trade Show,SMB,Negative,41.7,3,10419.34,2,2,0
+Referral,SMB,Negative,66.3,3,7282.9,63,1,0
+Email Campaign,SMB,Positive,51.8,4,9917.66,87,7,0
+Cold Call,Startup,No Response,90.4,3,5944.75,72,2,0
+Referral,Individual,Neutral,46.8,2,949.82,62,20,1
+Cold Call,Individual,Positive,59.9,6,945.88,13,0,0
+Website,SMB,No Response,69.3,3,4560.15,81,0,1
+Partner,SMB,Neutral,36.8,4,6959.48,74,2,0
+Social Media,Startup,Neutral,54.4,2,,48,0,0
+Social Media,Startup,No Response,50.1,3,9252.92,83,8,0
+Cold Call,SMB,Neutral,44.7,6,3685.19,42,9,0
+Website,Startup,No Response,46.3,5,4100.73,48,13,0
+Partner,Startup,Neutral,80.5,2,3218.67,70,8,0
+Referral,Startup,Positive,42.8,5,2828.52,65,2,1
+Website,Startup,Neutral,68.5,3,4759.31,50,0,0
+Referral,Enterprise,Negative,,5,45754.54,70,11,0
+Social Media,SMB,Neutral,25.3,7,7855.83,80,0,0
+Email Campaign,SMB,Positive,67.4,6,11080.77,58,9,1
+Social Media,Enterprise,No Response,24.9,4,,80,7,0
+Social Media,Startup,Negative,69.8,2,2263.97,37,19,0
+Website,SMB,Negative,44.8,2,21269.73,48,1,0
+Partner,Enterprise,Neutral,56.2,4,20143.32,58,4,1
+Cold Call,Startup,Neutral,27.5,2,5373.87,52,5,0
+Email Campaign,Startup,No Response,58.7,3,9043.39,16,0,0
+Website,Startup,No Response,76.4,8,2552.94,41,1,0
+Partner,SMB,Negative,38.2,5,11097.95,12,0,0
+Referral,Startup,No Response,42.6,5,3405.19,62,12,0
+Website,SMB,Neutral,66.0,3,4300.94,72,4,0
+Cold Call,SMB,Positive,66.6,2,14790.15,61,5,0
+Website,Enterprise,Neutral,2.4,3,27715.22,77,5,0
+Website,Startup,Positive,100.0,7,12028.75,58,11,1
+Email Campaign,Startup,Positive,67.6,4,3714.93,34,1,0
+Referral,SMB,Neutral,71.3,4,7776.23,6,6,1
+Partner,SMB,No Response,52.8,3,7330.87,3,3,0
+Referral,Startup,No Response,15.2,3,4256.78,86,6,0
+Social Media,Startup,No Response,70.8,1,2748.49,70,3,0
+Cold Call,SMB,No Response,43.6,2,4219.89,30,2,0
+Email Campaign,Individual,No Response,68.0,4,1312.07,86,4,0
+Email Campaign,Startup,No Response,51.2,6,2705.49,22,0,0
+Cold Call,Individual,Positive,61.2,3,1096.32,69,3,0
+,Individual,No Response,39.0,4,955.3,19,2,0
+Referral,Individual,Positive,,6,899.39,64,3,1
+Website,Startup,Positive,29.9,7,5337.41,7,7,1
+Email Campaign,SMB,,100.0,5,16277.86,61,15,1
+Trade Show,Enterprise,No Response,100.0,6,26019.06,41,3,1
+Website,SMB,No Response,91.9,4,19741.13,52,7,0
+Cold Call,Startup,Negative,84.1,4,3061.54,4,3,0
+Trade Show,SMB,Negative,54.1,6,7244.58,33,3,0
+Social Media,Individual,Negative,81.7,4,2179.72,15,1,0
+Partner,Enterprise,Positive,53.9,2,27604.0,55,3,0
+Cold Call,SMB,Negative,21.8,5,3163.91,1,1,0
+Email Campaign,SMB,No Response,89.1,3,13862.53,81,4,0
+Referral,SMB,Negative,80.8,3,9098.02,16,7,1
+Partner,Enterprise,Positive,55.3,4,94857.83,47,0,1
+Referral,Enterprise,Positive,29.0,7,35681.23,89,11,1
+Social Media,Startup,Negative,43.1,7,1888.88,37,11,0
+Referral,SMB,Positive,15.9,5,11715.84,49,1,0
+Email Campaign,Enterprise,Neutral,76.8,3,25898.7,86,18,0
+Email Campaign,Enterprise,Neutral,20.7,7,19108.64,6,6,0
+Cold Call,SMB,Positive,62.3,2,9806.59,51,1,0
+Trade Show,Enterprise,Positive,,2,25285.42,51,28,0
+Referral,Startup,Negative,24.6,3,6913.41,65,0,0
+Email Campaign,Startup,,61.2,5,1413.62,54,6,0
+Referral,Enterprise,Negative,48.7,2,26525.86,43,4,0
+Referral,SMB,Neutral,74.4,2,3611.29,49,17,1
+,Enterprise,Positive,28.1,5,35868.83,26,1,1
+Website,SMB,Neutral,39.3,3,12833.56,30,6,0
+Website,Individual,Neutral,3.5,4,500.0,85,0,0
+Email Campaign,SMB,Positive,7.9,8,10859.23,59,0,0
+Email Campaign,Individual,No Response,95.6,4,1659.4,61,7,0
+Email Campaign,Enterprise,Negative,100.0,3,47822.92,13,13,0
+Website,SMB,Neutral,58.0,3,8465.98,35,9,0
+Referral,SMB,Neutral,37.9,4,2526.51,20,1,0
+Website,SMB,Neutral,49.4,5,15334.79,85,12,0
+Social Media,Individual,,75.2,4,2791.11,89,3,0
+Trade Show,Enterprise,Positive,44.7,5,55975.14,30,0,1
+Website,Startup,Neutral,,6,1586.18,37,6,0
+Email Campaign,Individual,Neutral,55.7,6,1882.65,61,7,0
+Website,SMB,Neutral,43.5,2,10324.77,14,2,1
+Referral,SMB,No Response,44.4,8,4569.28,50,17,0
+Website,SMB,Positive,62.5,5,5564.27,20,0,1
+Referral,SMB,Positive,34.5,3,8099.85,47,6,0
+Email Campaign,Startup,Positive,65.9,2,3234.61,65,6,0
+Trade Show,SMB,Positive,45.6,3,9448.5,66,11,0
+Website,Individual,Neutral,58.8,4,4127.96,11,6,0
+Cold Call,Startup,,86.4,3,3385.62,26,1,0
+Email Campaign,SMB,Negative,52.3,1,5789.76,32,0,0
+Partner,Startup,No Response,76.2,5,2980.84,65,3,1
+Email Campaign,SMB,Neutral,16.6,4,8357.91,30,0,0
+Website,Individual,Positive,45.7,4,1109.4,42,9,0
+Email Campaign,Enterprise,Neutral,56.6,5,20893.11,21,14,1
+Referral,Individual,Neutral,98.3,4,2188.76,31,3,0
+Partner,Startup,Negative,12.9,6,4382.6,43,15,0
+Referral,Individual,Neutral,53.9,5,577.6,19,2,1
+Email Campaign,SMB,Positive,88.0,2,11453.09,10,10,0
+Website,Startup,Neutral,38.7,2,3067.06,13,8,0
+Referral,SMB,Positive,51.3,5,11975.0,41,4,0
+Trade Show,Startup,Negative,63.3,4,2790.81,15,0,0
+Email Campaign,Enterprise,Positive,60.1,9,18863.87,3,0,1
+,SMB,Positive,90.4,6,8979.11,75,3,0
+Partner,SMB,Positive,65.9,3,9779.0,87,4,1
+Trade Show,SMB,No Response,85.2,1,8334.5,46,6,0
+Referral,SMB,Neutral,48.1,4,1546.92,54,0,1
+Cold Call,Startup,No Response,39.7,4,2388.69,15,3,0
+Cold Call,SMB,Neutral,51.0,3,4906.78,7,5,0
+Email Campaign,Startup,Positive,30.5,5,6028.68,8,1,1
+Referral,Enterprise,No Response,66.6,6,44583.0,17,6,0
+Website,Startup,Positive,47.5,4,2623.77,10,2,0
+Trade Show,Startup,Positive,41.2,6,2302.92,66,0,1
+Partner,SMB,Neutral,67.0,4,8250.49,69,0,0
+Trade Show,Startup,Positive,,8,2749.47,66,2,1
+Partner,Individual,Positive,73.0,5,859.58,26,4,0
+Social Media,Startup,No Response,45.5,5,2666.23,33,4,0
+Social Media,SMB,Neutral,,2,4926.0,32,8,0
+Social Media,SMB,Positive,47.4,4,19433.55,14,2,0
+Cold Call,Startup,Neutral,69.9,5,1855.33,43,0,1
+Cold Call,SMB,No Response,60.0,2,12794.66,48,6,0
+Website,Startup,Positive,72.4,5,5892.95,19,0,1
+,SMB,Positive,58.4,0,13858.76,25,11,0
+Referral,Startup,No Response,19.4,4,7996.07,42,4,0
+Website,Enterprise,No Response,78.2,4,77859.56,9,2,1
+Email Campaign,Enterprise,Negative,54.1,3,29076.51,53,1,0
+Referral,Individual,Neutral,73.4,4,1125.21,31,7,1
+Website,Individual,Positive,71.2,7,2165.14,64,0,1
+Social Media,Individual,Neutral,39.0,2,1375.96,67,4,0
+Trade Show,Individual,No Response,35.9,1,2220.01,33,6,0
+Website,SMB,Positive,70.4,8,4198.14,32,16,1
+Website,SMB,Neutral,49.3,1,4926.34,47,7,0
+Referral,Enterprise,Positive,76.6,4,34329.55,4,4,1
+,SMB,No Response,52.1,3,1643.21,18,1,0
+Social Media,Enterprise,No Response,78.5,6,14538.26,11,0,1
+Website,Individual,Neutral,65.3,5,752.47,26,25,0
+Social Media,Enterprise,Negative,62.3,3,24547.19,54,0,0
+Website,Enterprise,Negative,47.8,6,85501.79,22,10,0
+Referral,SMB,Positive,61.1,3,3320.68,47,0,1
+Partner,Enterprise,Neutral,82.2,5,37550.76,62,0,1
+Website,Enterprise,No Response,,7,48722.69,61,4,0
+Website,Startup,Positive,67.7,5,3849.58,48,5,1
+Cold Call,SMB,Neutral,57.0,3,2412.97,51,0,0
+Email Campaign,SMB,Positive,58.7,9,6186.19,40,2,1
+Partner,Individual,Negative,93.9,6,1430.12,45,4,1
+Partner,SMB,Neutral,82.4,4,7976.76,71,1,1
+Website,Startup,No Response,57.7,4,3622.81,43,0,0
+Website,SMB,Neutral,60.7,2,11813.47,32,1,1
+Social Media,Enterprise,Positive,40.6,4,54522.73,86,5,0
+Referral,SMB,Negative,52.2,4,11583.32,82,1,0
+,Individual,Positive,,4,2054.1,77,3,0
+Email Campaign,Startup,Positive,74.7,4,7055.66,74,0,1
+Website,SMB,Neutral,72.5,6,10535.95,35,5,1
+,SMB,No Response,31.6,4,11793.75,86,5,0
+Website,Startup,Neutral,77.5,2,1009.44,59,5,1
+Cold Call,Startup,Positive,54.0,6,3285.37,80,2,0
+Cold Call,SMB,Neutral,34.3,3,6780.31,2,1,0
+Cold Call,Individual,Positive,85.4,4,693.98,10,1,0
+Email Campaign,Startup,Positive,88.2,6,5591.34,2,2,1
+Email Campaign,Startup,Neutral,61.8,5,2450.23,89,4,0
+Partner,Enterprise,Positive,71.6,3,24573.89,29,13,0
+Partner,Enterprise,Neutral,72.9,6,33994.47,4,0,1
+Cold Call,Individual,No Response,86.7,4,1438.84,68,36,0
+Website,SMB,No Response,72.0,2,4059.23,71,1,0
+Social Media,SMB,Positive,26.8,4,10017.79,83,3,0
+Partner,SMB,Neutral,100.0,3,4199.99,52,15,0
+Referral,Enterprise,Positive,79.4,7,18205.21,61,5,1
+Cold Call,Startup,Negative,44.8,2,2440.51,55,0,0
+Cold Call,Enterprise,Positive,33.3,4,40900.17,63,5,1
+Website,Startup,Positive,67.1,5,1732.08,47,2,1
+Email Campaign,SMB,Neutral,49.9,1,6418.73,3,3,0
+Referral,SMB,Positive,63.3,12,2624.31,15,7,1
+Social Media,Enterprise,Positive,72.4,4,18423.12,83,1,0
+Social Media,Startup,Positive,43.5,4,,5,1,0
+Social Media,Enterprise,No Response,31.4,5,22035.53,8,4,0
+Referral,Enterprise,No Response,64.5,8,77448.47,72,0,1
+Referral,Startup,No Response,44.3,7,2156.35,85,4,0
+Social Media,SMB,No Response,59.2,5,5177.13,40,7,0
+Social Media,SMB,Neutral,26.4,1,9960.52,13,5,0
+Cold Call,SMB,Negative,50.5,5,15580.11,53,13,0
+Trade Show,Startup,No Response,71.7,2,1164.62,3,3,0
+,SMB,No Response,69.3,6,17544.39,33,9,1
+Trade Show,Enterprise,No Response,38.7,0,,51,1,0
+Website,SMB,Neutral,30.3,4,9336.77,79,11,0
+Website,Enterprise,Neutral,56.3,2,113460.93,11,11,1
+Cold Call,SMB,Neutral,68.3,2,6272.29,54,6,0
+Website,Enterprise,Positive,64.9,6,23448.07,3,3,1
+Website,Enterprise,Neutral,44.7,8,21317.74,42,1,1
+Website,SMB,Positive,62.6,7,9910.55,60,2,0
+Cold Call,Individual,Positive,89.1,5,779.46,4,4,1
+Social Media,Enterprise,Negative,60.5,1,16284.36,66,2,0
+Website,Enterprise,No Response,20.1,5,29207.25,88,1,0
+Email Campaign,Individual,Neutral,60.5,4,500.0,27,11,0
+Social Media,Individual,Neutral,100.0,4,2204.11,68,0,1
+Website,Startup,Neutral,27.7,2,3551.92,48,2,0
+Website,SMB,Negative,56.7,2,,82,2,0
+Trade Show,SMB,No Response,51.0,7,5742.76,53,0,0
+Social Media,Enterprise,No Response,58.1,3,21277.38,72,5,0
+Cold Call,Enterprise,Neutral,60.3,3,34616.13,15,1,0
+Social Media,SMB,Neutral,81.1,4,12980.32,23,1,1
+Website,SMB,No Response,57.9,9,12312.14,40,10,0
+Referral,SMB,Negative,84.1,1,5327.43,81,1,0
+Social Media,SMB,Neutral,53.4,5,5724.75,57,0,1
+Website,SMB,Neutral,48.3,6,11732.98,19,0,0
+Social Media,SMB,Neutral,41.3,3,16709.89,79,13,0
+Cold Call,Startup,Neutral,16.0,6,2196.11,56,1,1
+Social Media,Individual,Negative,,3,1749.49,38,9,0
+Cold Call,SMB,No Response,100.0,6,13100.27,35,13,0
+Referral,SMB,Neutral,,7,26480.18,63,9,0
+Website,SMB,Neutral,71.1,4,4291.35,79,8,1
+Website,Enterprise,Neutral,46.9,4,11242.96,45,1,1
+Social Media,Startup,Positive,,4,4753.69,76,6,0
+Website,Enterprise,Neutral,77.7,3,48041.59,63,6,1
+Website,SMB,No Response,100.0,5,7054.67,7,5,1
+Website,SMB,No Response,88.7,3,9621.31,71,0,0
+Website,Enterprise,Positive,73.7,5,,50,27,0
+Social Media,Enterprise,No Response,56.8,8,34231.99,48,13,0
+Referral,SMB,No Response,60.6,3,8596.14,55,13,1
+Partner,Individual,Positive,39.4,5,3749.62,6,4,0
+Website,SMB,No Response,24.1,5,4751.32,81,12,0
+Email Campaign,SMB,No Response,31.2,3,7467.75,78,2,0
+Cold Call,Enterprise,No Response,57.1,5,35954.43,89,2,1
+Referral,SMB,Positive,49.6,4,9178.38,54,21,1
+Trade Show,Enterprise,Positive,23.7,10,91851.79,22,1,0
+Partner,SMB,Neutral,55.2,7,14589.88,54,1,0
+Trade Show,Startup,Positive,49.0,5,1687.15,26,3,0
+,SMB,Neutral,30.2,3,6347.96,46,2,1
+Website,SMB,No Response,47.9,5,7074.91,72,31,0
+Email Campaign,Enterprise,Positive,48.9,3,16605.25,16,5,0
+Referral,Enterprise,Neutral,42.4,0,33954.09,41,0,1
+Social Media,SMB,Negative,76.4,2,5738.0,44,5,0
+Email Campaign,Individual,Neutral,14.1,3,1922.38,83,1,0
+Cold Call,SMB,Neutral,12.3,6,5709.95,48,1,0
+Social Media,SMB,Neutral,56.1,5,10613.42,31,13,0
+Email Campaign,Startup,Positive,58.1,1,1129.06,35,0,1
+Website,Enterprise,Positive,,4,14940.89,27,0,1
+Website,Enterprise,No Response,44.1,6,63709.06,14,3,1
+Email Campaign,SMB,Neutral,35.8,3,7656.61,64,0,0
+Cold Call,Startup,Neutral,55.8,3,4220.62,68,3,0
+Referral,SMB,Positive,46.3,6,8927.14,18,0,1
+Referral,Startup,No Response,90.1,3,4946.92,41,0,1
+Social Media,Individual,Positive,48.9,7,500.0,68,2,0
+Social Media,Startup,No Response,54.8,4,,63,15,0
+Email Campaign,Individual,Neutral,100.0,6,1328.32,8,6,0
+,Startup,No Response,51.7,6,1674.05,5,3,0
+Referral,Startup,Positive,68.2,3,5798.23,7,1,0
+Cold Call,Startup,Positive,70.2,1,4549.46,45,6,1
+Referral,Startup,Neutral,72.1,6,3494.73,82,10,0
+Email Campaign,Startup,No Response,62.4,5,2915.07,7,7,0
+Email Campaign,Individual,Positive,60.3,4,2080.68,63,2,1
+Website,SMB,Neutral,58.2,4,4585.74,66,4,0
+Website,Startup,Neutral,43.3,6,,86,20,0
+Website,SMB,Positive,63.2,3,12935.13,52,7,1
+Trade Show,Startup,Neutral,100.0,6,1524.82,85,5,1
+Email Campaign,SMB,Positive,82.6,8,11220.8,41,2,1
+Website,Startup,Neutral,62.7,9,1913.86,24,0,0
+Trade Show,Startup,Positive,74.8,2,1860.11,87,9,0
+Cold Call,Individual,Neutral,,3,1825.36,47,6,0
+Cold Call,SMB,Neutral,50.3,5,,30,1,0
+Partner,Startup,Neutral,76.9,5,5210.01,58,1,1
+Website,Startup,Neutral,88.7,2,6626.61,38,1,0
+Website,Individual,Negative,39.0,4,834.08,67,2,0
+Email Campaign,Individual,Neutral,45.4,6,1385.55,66,6,0
+Website,SMB,No Response,100.0,3,12672.79,2,2,1
+Email Campaign,SMB,Positive,58.1,1,12940.72,47,18,1
+Website,Enterprise,Neutral,96.1,5,39873.95,77,5,1
+Website,Individual,Positive,60.6,5,1864.73,59,17,1
+Website,SMB,Neutral,61.4,6,9723.85,65,3,1
+Cold Call,Startup,No Response,49.3,6,2504.7,87,3,1
+Website,Startup,No Response,76.7,3,3516.78,31,0,0
+Website,SMB,Neutral,85.9,3,14196.81,62,3,0
+,Enterprise,No Response,33.2,5,27213.24,3,3,0
+Referral,Enterprise,Positive,48.2,5,25458.32,14,8,1
+Referral,Startup,Positive,76.1,1,8867.47,63,2,1
+Website,SMB,No Response,53.1,2,14190.27,19,0,1
+Referral,Enterprise,Positive,45.1,1,53348.74,71,2,1
+Referral,Startup,Positive,78.2,5,1096.83,78,2,1
+Email Campaign,SMB,Negative,80.3,5,10453.29,80,2,0
+Website,Individual,Negative,46.1,4,2206.89,5,0,0
+Trade Show,SMB,No Response,,2,11175.34,29,9,0
+Partner,Enterprise,Neutral,29.4,2,27737.98,46,6,0
+Website,Enterprise,No Response,36.3,2,31202.76,2,2,0
+Website,SMB,Positive,58.7,3,9913.02,81,1,1
+Website,SMB,Neutral,56.7,9,7817.09,86,6,0
+Email Campaign,Startup,Neutral,34.7,1,3704.4,70,7,0
+Website,SMB,Negative,40.2,3,8954.8,25,2,0
+Trade Show,SMB,Negative,32.6,1,12433.95,11,3,0
+,SMB,No Response,66.0,1,10719.77,74,2,0
+Social Media,SMB,Positive,12.7,5,14207.52,66,0,0
+Cold Call,Individual,Neutral,33.7,5,955.14,85,5,0
+Partner,Enterprise,Positive,15.0,6,33929.24,35,0,1
+Website,Individual,Negative,65.2,4,629.13,15,1,0
+Referral,SMB,Positive,16.3,3,11608.88,81,5,1
+Referral,Enterprise,Positive,56.7,4,63595.61,10,6,1
+Partner,SMB,No Response,92.1,6,5780.69,51,4,1
+Email Campaign,Enterprise,Neutral,92.8,7,26563.77,42,10,0
+Social Media,Startup,No Response,16.3,6,9533.43,49,4,1
+Website,SMB,Positive,62.6,5,3191.06,36,11,0
+Partner,SMB,No Response,34.2,3,11969.9,1,1,0
+Cold Call,Startup,Positive,29.8,4,6834.71,56,8,1
+Cold Call,Startup,Positive,53.5,5,4408.21,23,1,0
+Partner,Individual,Neutral,83.0,4,1336.2,11,2,1
+Referral,Individual,Positive,69.2,2,1059.14,37,1,0
+Referral,Startup,No Response,40.3,3,3027.86,26,2,1
+Email Campaign,Startup,Positive,71.5,4,4540.9,65,11,0
+Website,Startup,Positive,6.6,4,3925.21,33,22,0
+Referral,SMB,No Response,39.4,10,11789.03,47,0,0
+Website,Startup,Positive,37.9,4,3133.72,44,0,1
+Website,Enterprise,No Response,57.7,5,68350.47,76,5,0
+Trade Show,Startup,No Response,51.5,5,1610.66,10,6,0
+Email Campaign,Individual,Positive,52.9,4,1024.82,4,4,0
+Referral,Enterprise,No Response,52.2,5,62504.79,78,3,0
+Referral,Startup,Positive,56.5,8,6887.03,29,8,1
+Cold Call,Individual,Neutral,67.9,3,657.07,64,0,0
+Email Campaign,Enterprise,Positive,59.3,4,17006.79,54,14,0
+Partner,SMB,No Response,49.7,6,15286.5,68,0,1
+Partner,Individual,Neutral,64.8,5,1055.89,59,6,1
+Referral,Individual,Neutral,74.2,3,1443.48,22,1,0
+Referral,Enterprise,Negative,43.8,4,36493.05,45,12,0
+Cold Call,SMB,Neutral,54.7,10,10550.01,28,6,0
+Email Campaign,Startup,Negative,81.6,3,2008.7,36,7,0
+,Enterprise,No Response,31.7,2,13262.89,49,8,0
+Email Campaign,SMB,Negative,95.7,4,11040.99,7,2,0
+Cold Call,Enterprise,Negative,26.5,7,43162.56,3,2,0
+Referral,Enterprise,Negative,48.4,4,43242.98,62,0,0
+Referral,SMB,Positive,35.1,2,11411.19,8,8,0
+Referral,Startup,No Response,100.0,3,4960.69,81,7,1
+Website,Startup,No Response,44.9,5,1246.74,58,2,1
+Website,Startup,No Response,45.0,4,2105.65,72,2,0
+Social Media,SMB,Positive,47.8,4,8198.74,42,11,1
+Referral,SMB,Negative,58.1,6,4733.22,63,4,0
+Website,Enterprise,Positive,48.8,2,20267.09,17,7,0
+Email Campaign,Enterprise,Neutral,53.1,2,16647.65,57,1,0
+Social Media,SMB,Neutral,2.0,6,4938.35,28,4,0
+Website,Enterprise,Positive,57.3,3,12593.52,69,3,1
+Social Media,Enterprise,No Response,56.4,2,39031.66,33,25,0
+,Enterprise,Positive,78.8,5,19118.93,70,10,1
+Email Campaign,Startup,No Response,84.8,4,6707.83,80,3,0
+Email Campaign,Startup,,51.9,7,5129.12,1,1,0
+,Individual,Neutral,,3,1348.4,6,6,0
+Partner,Startup,No Response,31.8,2,6346.26,32,0,0
+Referral,SMB,Positive,72.9,7,9219.07,49,1,1
+Partner,Enterprise,No Response,43.4,4,63726.82,78,1,1
+Email Campaign,SMB,Negative,29.9,6,5027.27,40,0,0
+Website,Enterprise,Positive,51.9,6,35425.59,76,2,1
+Website,SMB,No Response,86.8,6,7300.32,65,0,0
+Email Campaign,SMB,Neutral,60.0,3,2699.61,64,4,0
+Email Campaign,SMB,Neutral,88.9,7,12771.67,81,12,0
+Website,SMB,No Response,39.5,0,15110.43,28,2,0
+Social Media,Startup,Neutral,79.1,6,2150.05,60,2,1
+Trade Show,Startup,No Response,41.7,5,2905.97,72,5,0
+Cold Call,Startup,Positive,61.0,1,9203.92,87,3,0
+Cold Call,Startup,Neutral,60.8,3,9281.03,21,3,0
+Website,SMB,Negative,70.6,6,14769.97,71,1,0
+Social Media,Enterprise,Positive,,2,21687.24,20,4,1
+Referral,Startup,No Response,39.7,3,2726.94,86,3,0
+Trade Show,SMB,Positive,75.4,4,6233.2,48,11,0
+Referral,SMB,No Response,94.1,3,16358.2,78,13,0
+Email Campaign,SMB,Neutral,43.2,4,5632.99,51,14,0
+Referral,Individual,Neutral,15.6,5,1478.19,7,1,1
+Website,Startup,Positive,67.0,2,3046.44,32,1,0
+Social Media,SMB,Neutral,48.7,0,9268.21,55,11,0
+Cold Call,Startup,Negative,53.1,5,4335.11,54,7,0
+Cold Call,SMB,Neutral,68.2,5,9783.85,49,3,0
+Partner,SMB,Neutral,46.0,4,6426.24,64,4,0
+Partner,SMB,,50.1,3,20672.79,52,0,0
+Trade Show,SMB,Neutral,53.8,2,15142.84,17,1,0
+Website,Startup,Neutral,88.3,4,2185.3,7,2,0
+Email Campaign,Enterprise,Neutral,56.7,6,27840.5,26,5,0
+Trade Show,Startup,Positive,28.8,5,4070.25,13,2,1
+Referral,SMB,No Response,29.7,1,3231.17,63,10,0
+Website,Startup,Negative,59.1,2,2061.3,87,3,0
+Social Media,Startup,,31.2,3,4429.02,83,0,0
+Cold Call,Startup,Negative,21.6,7,5512.56,51,0,0
+Email Campaign,SMB,Neutral,70.0,5,7804.6,79,4,0
+Partner,Individual,Neutral,71.1,5,1340.88,59,5,0
+Email Campaign,SMB,No Response,47.9,7,4185.48,12,3,0
+Cold Call,Startup,Negative,62.5,2,4518.77,53,0,0
+Referral,Startup,No Response,60.1,4,10756.19,51,3,0
+Referral,Enterprise,Neutral,69.3,4,17366.47,49,5,1
+Website,SMB,No Response,69.3,6,21079.49,72,5,0
+Social Media,SMB,No Response,2.0,4,7943.9,88,11,0
+Social Media,SMB,Negative,50.7,3,12481.93,22,10,0
+Referral,SMB,,67.4,5,14770.14,2,1,1
+Referral,SMB,Neutral,47.0,3,4404.4,58,2,0
+Trade Show,SMB,Positive,56.8,5,5129.01,10,1,0
+Website,Enterprise,Neutral,72.5,5,,39,3,1
+Cold Call,Startup,Neutral,,7,1727.89,83,0,0
+,SMB,Negative,89.2,3,11905.7,59,8,0
+Email Campaign,Startup,Neutral,80.8,5,2856.81,84,0,0
+Website,Enterprise,Neutral,53.4,5,17447.03,3,3,1
+Email Campaign,SMB,Neutral,51.6,3,6658.74,63,24,0
+Referral,Enterprise,No Response,2.0,4,51665.01,28,5,0
+Email Campaign,Startup,Neutral,48.8,3,3977.58,7,3,0
+Website,SMB,Positive,26.2,4,5800.01,28,14,0
+Cold Call,Individual,Negative,60.9,4,1369.59,84,3,0
+Cold Call,SMB,,59.4,4,,38,11,0
+Website,SMB,Neutral,71.3,8,8872.28,82,2,0
+Website,SMB,Positive,86.7,4,13689.38,11,6,0
+,Startup,Neutral,55.4,3,4417.97,59,0,0
+,SMB,No Response,100.0,8,14987.87,39,7,1
+Website,SMB,Negative,61.1,3,5851.83,27,9,0
+Partner,Enterprise,Positive,27.2,0,9323.64,49,1,0
+Referral,Enterprise,Negative,43.6,3,39437.15,55,5,0
+Social Media,Enterprise,No Response,47.8,3,16430.85,3,3,1
+Partner,Individual,Neutral,69.0,7,1188.78,59,2,0
+Website,SMB,Positive,35.2,5,18090.25,27,5,0
+Email Campaign,Enterprise,Neutral,49.4,4,49946.61,72,16,0
+Trade Show,Individual,Negative,52.5,3,643.91,16,1,0
+Email Campaign,Enterprise,,46.1,4,22150.79,26,10,0
+Cold Call,SMB,Neutral,73.9,3,5278.59,87,4,0
+Cold Call,Startup,No Response,70.1,3,1657.99,22,10,0
+Website,Individual,,81.7,5,2135.47,12,0,0
+Cold Call,Startup,No Response,48.7,4,4206.08,49,3,0
+Partner,SMB,No Response,82.5,4,10730.93,56,3,0
+Partner,Individual,Positive,26.0,6,1124.44,51,0,0
+Website,Enterprise,Negative,25.5,7,26652.09,36,1,0
+Email Campaign,Individual,Positive,29.3,5,1587.81,10,3,0
+Referral,Startup,Positive,,4,2816.04,26,5,0
+,Individual,Negative,82.5,3,1941.37,6,1,0
+Website,SMB,,42.8,4,,77,2,0
+Partner,Enterprise,Positive,45.5,6,44451.36,24,0,1
+Social Media,Startup,No Response,51.2,2,2735.94,60,0,0
+Website,SMB,Neutral,68.6,3,3312.56,24,24,0
+Website,SMB,Positive,45.5,0,13183.71,56,4,0
+Social Media,Individual,No Response,44.3,3,,9,5,0
+Website,Startup,No Response,26.4,7,3901.79,9,5,0
+Cold Call,SMB,No Response,43.4,3,3930.38,29,0,0
+Trade Show,SMB,Positive,81.9,2,4994.75,24,5,1
+Email Campaign,Enterprise,Neutral,58.0,5,28878.02,29,5,0
+Referral,Enterprise,No Response,39.7,9,23914.17,25,7,0
+Cold Call,Enterprise,Positive,83.2,3,17262.05,62,6,0
+Website,Startup,Positive,43.1,4,4258.71,39,1,0
+Partner,Startup,,87.2,2,9494.72,14,14,0
+Referral,SMB,Neutral,86.9,6,5808.18,83,8,0
+Website,SMB,Positive,57.2,3,8429.9,57,4,1
+Referral,Startup,No Response,,4,3362.36,36,5,0
+Partner,Startup,Negative,100.0,3,3725.73,46,2,1
+Website,Individual,Positive,64.5,3,1035.1,30,16,0
+Trade Show,SMB,No Response,48.9,2,4745.96,35,4,0
+Email Campaign,Startup,Positive,77.0,3,1963.85,7,1,0
+Social Media,SMB,,71.5,3,8409.51,74,4,1
+Partner,SMB,No Response,84.8,3,11440.68,35,5,1
+Trade Show,Individual,Neutral,41.4,4,1544.64,62,2,0
+Partner,SMB,Negative,63.0,5,4441.64,5,3,0
+Website,SMB,Neutral,29.9,4,7665.31,9,1,0
+Social Media,SMB,Positive,70.7,3,5437.92,33,3,0
+Cold Call,SMB,Neutral,55.5,5,11296.16,4,3,0
+Cold Call,SMB,Positive,62.2,4,14639.03,87,4,1
+Trade Show,Startup,Negative,52.8,5,11372.39,4,0,1
+Partner,SMB,No Response,50.5,7,8015.55,50,1,0
+Email Campaign,Enterprise,Neutral,36.9,1,28886.99,32,7,1
+Cold Call,Individual,Neutral,,2,1283.71,19,6,1
+Cold Call,SMB,No Response,88.8,7,21602.76,13,1,1
+Referral,Individual,No Response,43.8,4,795.27,27,1,0
+Referral,Enterprise,Positive,68.2,3,4265.33,5,1,1
+Referral,SMB,Positive,65.5,6,17171.22,51,0,1
+Website,SMB,Positive,56.2,5,5483.1,21,15,0
+Website,Startup,Neutral,22.4,1,4610.58,2,2,0
+Social Media,Enterprise,Neutral,27.4,7,52902.15,11,2,0
+Cold Call,Individual,Positive,38.8,6,2530.24,81,15,0
+Partner,SMB,Neutral,8.9,4,22070.56,22,2,0
+Email Campaign,SMB,Neutral,87.0,5,18969.82,52,3,1
+Website,SMB,Positive,64.1,3,8506.59,37,2,1
+Website,Enterprise,Negative,55.3,3,34828.31,44,3,0
+Website,SMB,No Response,,3,7870.06,77,8,0
+Partner,SMB,Neutral,15.9,2,15021.09,64,8,0
+Website,SMB,Neutral,55.9,6,6465.04,50,6,1
+Cold Call,Startup,Neutral,99.4,3,5399.62,18,18,0
+Partner,SMB,No Response,40.6,5,6288.77,76,6,0
+Partner,Enterprise,Neutral,75.0,1,17866.99,2,2,1
+Website,Enterprise,Neutral,45.4,5,10424.11,50,0,0
+Website,Enterprise,Negative,57.2,3,,55,2,0
+Website,Enterprise,No Response,,4,27224.9,85,12,0
+Website,SMB,No Response,48.4,3,10593.44,15,1,0
+,Enterprise,Positive,40.8,4,30787.92,26,4,1
+Email Campaign,Individual,Positive,,2,2809.39,2,0,0
+Trade Show,Enterprise,No Response,57.0,5,24696.26,22,1,0
+Cold Call,Enterprise,Neutral,80.0,6,26583.6,83,13,0
+Email Campaign,Individual,No Response,40.9,2,1374.87,1,1,0
+Website,SMB,No Response,,9,15065.18,71,4,0
+Social Media,SMB,Neutral,62.0,6,26265.99,84,2,0
+Email Campaign,Individual,Neutral,65.6,7,2425.97,11,0,1
+Trade Show,Individual,Neutral,58.9,4,1848.94,33,4,0
+Partner,Startup,Positive,44.9,3,2403.66,80,15,0
+Referral,Enterprise,No Response,56.0,4,27482.15,65,12,0
+Website,SMB,No Response,46.3,2,4797.43,7,2,0
+Website,Individual,Neutral,77.1,3,1265.5,78,4,1
+Cold Call,Individual,No Response,,6,1998.15,72,3,0
+Partner,Enterprise,Neutral,23.1,7,38382.58,28,6,1
+,SMB,No Response,19.1,5,13505.92,37,1,0
+Social Media,SMB,Positive,18.0,2,26958.46,28,17,0
+Cold Call,Enterprise,No Response,69.6,2,93972.86,47,0,0
+Website,Startup,No Response,30.7,8,5533.61,70,3,0
+Referral,SMB,Positive,62.6,1,6507.77,60,1,1
+Email Campaign,SMB,Neutral,59.0,6,12770.48,87,4,0
+Email Campaign,Enterprise,No Response,54.6,6,16660.86,9,3,0
+Cold Call,SMB,Positive,65.6,2,,83,4,0
+Website,Enterprise,No Response,59.5,4,13373.9,81,7,0
+Social Media,SMB,Negative,2.0,4,7888.18,35,4,0
+Website,Enterprise,Negative,48.9,4,23647.55,13,6,1
+Partner,Individual,Neutral,65.4,5,1848.97,21,0,0
+Website,Enterprise,No Response,92.1,8,38377.45,84,10,1
+Website,SMB,Negative,93.1,6,8461.69,1,1,0
+Cold Call,Enterprise,Neutral,26.0,2,29314.1,9,3,0
+Cold Call,Enterprise,Positive,48.3,4,46749.88,7,3,1
+Cold Call,Enterprise,Positive,21.5,6,18390.04,16,1,0
+Cold Call,Enterprise,No Response,89.4,4,19870.9,71,4,0
+Partner,Enterprise,Neutral,,5,37204.13,6,2,1
+Cold Call,SMB,Positive,63.7,3,11287.65,86,3,0
+Cold Call,Startup,Neutral,59.7,2,4753.49,36,1,0
+Cold Call,Enterprise,No Response,86.4,3,27166.11,48,1,1
+Website,SMB,Neutral,82.6,2,9265.78,53,2,1
+,SMB,Negative,81.5,7,6382.1,73,9,0
+Website,Enterprise,No Response,66.0,8,21070.07,56,0,1
+Email Campaign,SMB,Negative,48.3,5,6136.32,6,4,0
+Website,Enterprise,Negative,72.9,6,20104.05,74,10,0
+Partner,Enterprise,Positive,74.0,4,18154.47,8,5,1
+Cold Call,SMB,No Response,51.8,2,5937.26,48,1,0
+Trade Show,Individual,Positive,48.3,3,1389.43,78,2,0
+Cold Call,Individual,Negative,80.9,6,1136.31,46,2,0
+Website,Individual,,92.6,3,840.1,38,20,0
+Social Media,SMB,No Response,39.5,3,4575.89,30,1,0
+Email Campaign,Enterprise,No Response,50.2,6,32013.35,70,5,0
+Social Media,SMB,Positive,63.7,5,15589.41,58,1,1
+Cold Call,Enterprise,No Response,66.7,5,45890.67,73,1,0
+Email Campaign,Enterprise,Positive,44.5,1,39082.19,81,4,0
+Trade Show,Enterprise,Neutral,97.4,4,41589.86,53,5,1
+Email Campaign,SMB,Neutral,65.3,1,12550.14,32,3,0
+Referral,SMB,Neutral,67.7,6,5585.3,53,3,1
+Email Campaign,Enterprise,No Response,94.7,3,50105.87,32,11,0
+Email Campaign,Startup,Negative,46.1,6,2491.98,19,13,0
+Partner,SMB,Neutral,54.1,3,6742.8,31,5,0
+Referral,Startup,Neutral,28.4,9,5539.15,43,8,1
+Cold Call,SMB,Negative,52.2,4,3791.83,21,4,0
+Social Media,SMB,No Response,23.2,9,9750.74,29,11,0
+Cold Call,Enterprise,Positive,72.5,3,29433.0,51,1,0
+,SMB,Negative,65.2,3,10728.32,13,13,0
+Cold Call,Enterprise,Positive,49.9,3,62928.53,10,6,0
+Website,Enterprise,No Response,53.8,5,14523.73,69,0,0
+Social Media,SMB,Neutral,72.8,6,5127.23,75,1,0
+Website,SMB,No Response,31.0,10,9209.54,28,8,0
+Website,Enterprise,Positive,60.5,2,32510.01,13,13,0
+Email Campaign,Individual,Positive,71.4,9,1092.52,42,8,1
+Social Media,Enterprise,No Response,16.8,6,23507.72,16,8,0
+Trade Show,SMB,Positive,71.1,3,3240.71,79,3,1
+Referral,SMB,Neutral,19.2,3,5124.98,7,7,0
+Website,SMB,No Response,53.4,4,3174.71,45,9,0
+Partner,SMB,No Response,30.4,7,5406.02,34,0,0
+Website,Enterprise,Positive,87.5,1,22819.67,42,6,0
+Website,Startup,Neutral,30.5,4,4930.11,68,10,0
+Referral,Enterprise,Negative,19.7,7,52310.12,24,12,0
+Cold Call,Enterprise,Neutral,58.9,7,36301.39,81,2,1
+Trade Show,SMB,Positive,46.9,4,3456.21,88,2,0
+Social Media,Individual,Positive,22.9,5,1844.08,39,5,0
+Email Campaign,Startup,Neutral,67.6,4,8224.07,35,3,0
+Website,Individual,Negative,,6,1487.06,21,1,0
+Referral,Startup,Neutral,33.2,2,3139.75,73,7,0
+Cold Call,Startup,Positive,43.3,4,4892.85,65,2,1
+Website,SMB,Neutral,73.6,7,4805.64,41,1,0
+Referral,Individual,Positive,84.5,7,1376.31,62,2,0
+Referral,SMB,Positive,80.3,7,6847.37,33,0,1
+Website,SMB,Negative,52.6,5,18791.83,61,3,0
+Cold Call,Startup,No Response,2.6,3,2535.72,73,1,0
+Email Campaign,SMB,Positive,64.6,5,3013.51,40,0,0
+Website,Enterprise,Neutral,88.4,2,36057.59,60,9,1
+Cold Call,SMB,Positive,83.1,5,22365.17,51,6,1
+Social Media,SMB,Positive,66.2,4,7063.12,7,7,1
+Social Media,Startup,No Response,29.8,2,8051.44,6,2,0
+Social Media,SMB,Neutral,44.4,5,13034.33,24,1,0
+,Startup,No Response,98.5,5,3313.21,23,4,0
+Social Media,SMB,Negative,24.8,0,,17,6,0
+Website,Startup,Positive,30.7,3,6284.64,83,3,1
+Referral,Enterprise,Negative,76.7,5,34487.64,54,6,0
+Website,Individual,Neutral,46.5,4,1816.93,4,2,1
+Cold Call,SMB,Positive,30.0,5,4793.2,81,0,1
+Referral,SMB,No Response,89.6,6,16462.66,27,2,1
+Website,SMB,Positive,66.1,5,10312.31,88,1,1
+Social Media,SMB,Neutral,47.6,9,16701.06,21,2,1
+Referral,SMB,No Response,30.8,2,4519.64,8,4,0
+Referral,Startup,Positive,100.0,6,7487.97,12,4,1
+Website,Individual,Negative,55.5,5,987.07,35,2,1
+Cold Call,Startup,Positive,86.7,3,1633.45,83,5,1
+Referral,SMB,No Response,75.7,1,18260.11,50,18,0
+Referral,SMB,Positive,44.5,4,3697.71,12,8,1
+Website,Startup,Positive,44.7,1,5875.59,29,3,0
+Social Media,Startup,,87.8,4,4683.32,44,13,0
+Partner,SMB,No Response,88.2,3,8040.39,49,5,1
+Cold Call,Individual,Positive,14.7,5,,75,0,0
+Email Campaign,SMB,Negative,68.1,6,5197.81,5,0,0
+Trade Show,Startup,Positive,53.3,1,4403.07,1,1,1
+Partner,Individual,Neutral,33.3,4,1374.39,65,18,0
+Email Campaign,Startup,Neutral,61.8,5,5306.48,10,9,0
+Trade Show,Enterprise,Positive,26.3,2,67920.6,61,0,1
+Trade Show,SMB,Negative,45.7,6,38270.29,31,19,0
+Social Media,Enterprise,Neutral,38.4,3,59289.23,35,6,0
+Cold Call,Startup,No Response,45.0,6,4963.35,14,0,0
+Website,SMB,Neutral,54.4,6,9631.65,69,1,1
+Website,Startup,Neutral,33.7,2,4024.42,17,0,1
+Cold Call,Individual,No Response,90.6,3,2179.26,1,1,0
+Cold Call,Enterprise,Negative,66.9,3,14766.21,53,0,0
+Referral,SMB,No Response,95.5,2,7203.96,14,14,1
+Email Campaign,Startup,Neutral,52.5,6,7052.98,16,0,0
+Cold Call,SMB,No Response,43.9,7,10443.65,20,5,0
+Social Media,Enterprise,No Response,94.7,4,13786.68,57,0,1
+Website,Enterprise,Neutral,43.3,5,28594.3,67,2,1
+Website,SMB,No Response,52.1,3,5415.3,82,2,0
+Social Media,Startup,Neutral,71.8,2,,88,2,0
+Trade Show,SMB,No Response,28.8,2,5648.28,21,0,0
+Partner,Enterprise,Negative,,1,38411.35,20,2,0
+Trade Show,SMB,Negative,68.8,7,5215.9,19,2,0
+Trade Show,SMB,No Response,83.9,2,12014.2,17,4,0
+Referral,SMB,No Response,75.6,5,5757.5,2,1,1
+Referral,Startup,No Response,84.6,5,1945.35,53,4,0
+Referral,SMB,Positive,53.6,5,5840.93,2,0,0
+Email Campaign,SMB,Neutral,37.0,5,7134.66,4,3,0
+Partner,Individual,Positive,100.0,0,1080.87,36,6,0
+Referral,SMB,Positive,22.4,1,8818.45,73,23,0
+Cold Call,SMB,Negative,24.6,1,,44,12,0
+Referral,Enterprise,Negative,68.4,3,16504.07,36,5,1
+Website,Enterprise,Neutral,91.7,4,13603.06,17,2,0
+Website,Enterprise,Positive,60.2,5,,61,5,1
+Website,Startup,No Response,78.0,6,1802.86,29,4,1
+Partner,Startup,Neutral,12.1,5,2415.63,89,5,0
+Referral,Enterprise,No Response,45.0,4,44126.87,13,4,0
+Social Media,Enterprise,Negative,14.8,8,32968.3,70,5,0
+Email Campaign,SMB,Neutral,73.2,1,10247.33,61,0,0
+Website,SMB,Positive,22.0,4,6176.13,33,7,0
+Website,Startup,Positive,27.9,4,3761.84,35,5,0
+Social Media,Startup,Positive,67.3,1,,86,0,0
+Referral,Individual,Neutral,79.4,3,1051.64,66,1,1
+Trade Show,SMB,Positive,52.5,3,5872.25,4,2,1
+Website,Startup,Positive,68.5,6,2853.78,49,12,1
+Email Campaign,SMB,Positive,67.8,7,14619.41,66,5,1
+,SMB,Positive,51.3,3,12399.95,34,2,0
+Website,Individual,No Response,31.9,3,805.15,62,4,0
+Referral,Enterprise,Positive,68.4,2,18370.25,56,17,0
+Partner,Startup,Negative,69.5,7,2630.06,30,1,0
+Referral,Startup,Positive,75.7,4,1550.67,1,1,1
+Cold Call,Individual,Positive,62.9,4,1624.09,4,4,0
+Cold Call,SMB,Positive,30.3,7,11908.25,62,3,1
+Website,SMB,No Response,71.2,5,7291.65,70,2,0
+Social Media,Startup,Positive,56.0,6,727.1,34,6,1
+Social Media,Startup,Neutral,45.4,3,2368.77,43,1,0
+Referral,SMB,Positive,49.5,4,19019.83,46,4,1
+Social Media,Startup,Negative,40.8,5,2135.79,79,0,0
+Website,SMB,Positive,75.6,7,19339.64,47,5,1
+Website,SMB,Neutral,24.8,7,8858.37,51,1,0
+Email Campaign,Individual,No Response,34.1,3,1307.04,50,2,0
+Partner,SMB,Positive,48.8,3,4990.78,12,11,0
+Website,SMB,Positive,91.5,4,17305.22,63,2,1
+Website,Individual,No Response,79.2,3,2040.8,81,1,0
+Cold Call,Startup,Positive,19.9,8,3823.38,10,1,0
+Social Media,Individual,Positive,85.7,5,606.15,7,2,0
+Website,SMB,Neutral,85.7,5,23338.61,44,6,1
+Referral,Individual,Positive,30.2,5,1332.88,69,3,0
+Social Media,Enterprise,Negative,2.0,7,28750.19,8,5,0
+Referral,SMB,No Response,54.4,5,30084.81,67,5,0
+Website,SMB,No Response,80.7,4,6757.57,21,11,0
+Website,Startup,Positive,91.0,3,10988.91,17,0,1
+Referral,Individual,,36.8,1,1453.81,17,9,0
+Cold Call,Startup,No Response,94.5,0,3851.16,47,4,0
+Trade Show,Startup,Positive,7.0,3,7978.4,54,9,0
+Email Campaign,SMB,Negative,47.9,1,5972.0,42,8,0
+Email Campaign,SMB,Neutral,46.8,2,4073.91,54,2,0
+Partner,SMB,No Response,81.4,3,7217.29,72,4,0
+Referral,Enterprise,Positive,84.6,3,15390.34,74,13,0
+Referral,SMB,Positive,,9,4950.54,65,11,1
+Partner,Startup,No Response,,5,1669.38,47,2,0
+Website,Startup,No Response,75.0,4,7481.79,20,0,1
+Social Media,Startup,Neutral,67.2,5,1684.34,67,5,0
+Social Media,SMB,Positive,19.2,7,23445.1,60,2,0
+,SMB,,10.5,5,5593.09,80,1,0
+Cold Call,Enterprise,,78.8,3,20101.04,64,2,0
+Website,SMB,Neutral,52.0,5,16375.47,12,12,0
+Website,SMB,No Response,27.7,3,19368.19,51,0,1
+Cold Call,SMB,Positive,51.4,6,10492.35,65,2,1
+Referral,Enterprise,Positive,64.0,6,42355.2,89,0,1
+Social Media,Startup,Positive,54.2,6,2239.5,30,7,0
+Trade Show,SMB,Negative,21.9,3,5906.5,77,0,0
+Social Media,SMB,Neutral,97.5,3,22904.56,25,2,1
+Referral,SMB,No Response,78.1,5,6563.44,34,4,1
+Referral,SMB,Negative,48.6,6,9681.72,86,0,0
+Website,SMB,No Response,49.5,3,4563.9,15,13,0
+Website,SMB,Neutral,63.9,4,4289.87,19,7,0
+,SMB,Neutral,31.1,5,8221.56,75,0,1
+Referral,Enterprise,Neutral,63.1,5,72054.3,82,15,1
+Website,Individual,No Response,26.7,6,1439.62,10,10,0
+Trade Show,Enterprise,Negative,54.4,3,27773.95,74,3,1
+Referral,SMB,No Response,30.3,3,7782.1,53,2,0
+,Enterprise,Neutral,31.4,2,28914.63,79,13,0
+Website,SMB,Neutral,92.2,5,5068.65,45,0,1
+Email Campaign,SMB,Negative,57.3,4,13274.36,53,1,0
+Social Media,Individual,Positive,60.6,3,1400.27,21,6,0
+Website,SMB,No Response,11.7,3,5211.95,53,0,0
+Trade Show,Startup,Positive,42.9,4,7016.63,38,0,0
+Trade Show,SMB,No Response,66.1,6,15993.09,36,4,0
+Trade Show,Enterprise,No Response,60.3,3,19595.19,25,3,1
+Website,SMB,Neutral,8.6,0,4587.62,36,3,0
+Website,SMB,Positive,60.6,4,9500.53,15,15,1
+Trade Show,SMB,No Response,64.1,3,15692.53,76,4,1
+Referral,Individual,Neutral,84.2,8,717.45,37,6,0
+Email Campaign,Startup,Neutral,41.6,4,2165.4,35,0,0
+Social Media,Individual,Neutral,6.7,3,2275.72,88,1,0
+Website,SMB,Neutral,34.1,1,4943.37,44,8,0
+Social Media,Startup,,31.9,6,3710.98,63,2,0
+Partner,SMB,Positive,72.2,5,25703.74,89,0,1
+Social Media,SMB,Neutral,2.0,6,7864.56,77,8,0
+Cold Call,Individual,Negative,46.1,7,1057.33,32,5,0
+Trade Show,Startup,Positive,87.4,2,2875.9,48,6,1
+Cold Call,Individual,Neutral,56.2,4,1417.62,74,0,1
+Social Media,Startup,No Response,75.7,5,,45,9,0
+Social Media,Enterprise,Negative,19.9,6,75889.45,25,1,0
+Social Media,Startup,No Response,20.8,6,4158.31,48,0,0
+Referral,SMB,No Response,87.6,2,7795.44,3,3,0
+Website,Individual,Positive,58.2,2,2730.19,79,0,1
+Website,Startup,Neutral,58.3,1,3216.86,53,0,1
+Cold Call,Enterprise,Negative,31.4,4,56256.25,23,8,0
+Cold Call,Enterprise,Negative,58.2,3,,43,23,0
+Email Campaign,Enterprise,Neutral,30.8,6,22539.78,3,0,1
+Referral,SMB,Neutral,82.1,5,9736.84,71,2,1
+Social Media,Enterprise,Neutral,100.0,8,25039.88,48,5,1
+Trade Show,Startup,Positive,66.6,3,6214.16,1,1,1
+Website,SMB,Negative,42.0,3,5398.05,41,22,0
+Social Media,Startup,No Response,2.0,5,4271.09,7,7,0
+Email Campaign,SMB,Neutral,18.9,1,5481.53,35,0,0
+Cold Call,SMB,Positive,90.2,4,14671.52,77,4,1
+Website,Enterprise,Neutral,33.4,5,37091.75,59,11,0
+Social Media,Individual,Positive,47.8,6,1503.9,43,1,0
+Partner,Enterprise,No Response,70.4,4,48842.49,46,1,0
+Social Media,Enterprise,,88.6,5,57029.23,46,1,1
+Trade Show,Enterprise,Positive,51.6,5,29104.6,9,2,1
+Partner,Startup,No Response,47.1,3,8491.03,21,8,0
+Referral,Enterprise,Negative,57.6,3,76463.4,73,0,0
+Email Campaign,SMB,Positive,42.2,6,11133.32,83,0,0
+Cold Call,Startup,Neutral,43.4,2,3582.71,13,4,0
+,Startup,Neutral,,1,4206.09,82,6,0
+Website,Enterprise,Positive,60.1,4,81213.02,3,0,1
+Referral,Enterprise,Neutral,100.0,3,18639.25,46,10,0
+Trade Show,SMB,No Response,65.7,0,,74,0,0
+Referral,Enterprise,Positive,,3,47570.47,20,10,0
+Social Media,Startup,Positive,32.4,4,5457.35,85,5,0
+Referral,SMB,No Response,67.6,7,8356.06,88,3,1
+Partner,SMB,Neutral,40.1,7,6573.08,38,0,0
+Trade Show,Enterprise,No Response,64.7,5,11140.5,80,5,0
+Referral,SMB,No Response,71.1,4,4386.12,8,2,0
+Social Media,Enterprise,No Response,57.1,6,57899.26,47,1,1
+Referral,Startup,No Response,100.0,1,6498.88,27,22,0
+Email Campaign,Enterprise,No Response,87.4,8,17856.07,56,5,0
+Email Campaign,Individual,No Response,81.9,6,883.63,23,1,0
+Social Media,Startup,Neutral,,5,1731.71,40,1,0
+Website,Enterprise,Neutral,94.8,3,,66,2,0
+Website,Enterprise,Neutral,24.4,4,25535.17,19,5,0
+Email Campaign,SMB,Neutral,86.1,9,9880.06,75,4,0
+Email Campaign,Enterprise,Positive,34.2,5,38421.83,61,3,0
+Cold Call,Enterprise,Neutral,43.6,3,70863.7,23,1,0
+Website,Individual,Neutral,68.4,5,792.28,60,0,0
+Referral,SMB,Positive,83.1,6,4241.98,29,5,1
+Trade Show,Enterprise,Positive,30.6,4,70852.37,49,12,1
+Website,SMB,,44.7,1,,55,10,0
+Referral,SMB,Neutral,58.1,2,4741.91,73,7,0
+Partner,Individual,No Response,51.9,2,835.47,32,5,0
+,Enterprise,Neutral,74.8,4,13158.32,41,10,0
+Social Media,Startup,No Response,100.0,3,8879.6,40,2,1
+Website,Startup,No Response,65.2,2,6112.31,77,0,0
+Trade Show,Enterprise,Positive,39.8,3,38807.42,75,5,0
+Social Media,Enterprise,Negative,27.5,2,12635.52,20,1,0
+Trade Show,SMB,Positive,48.8,3,29726.15,10,1,1
+Website,Individual,No Response,35.3,8,1260.06,86,9,0
+Cold Call,SMB,No Response,66.3,4,3205.46,15,2,1
+Social Media,Startup,Neutral,65.9,7,13345.09,19,5,0
+Website,Startup,No Response,45.8,7,2214.47,11,11,1
+Website,Startup,Neutral,99.7,4,3165.74,15,15,0
+Website,SMB,Positive,39.8,8,8404.17,6,6,1
+Partner,SMB,Positive,53.4,4,15947.32,54,9,1
+Email Campaign,Startup,Positive,70.1,4,2328.94,46,8,0
+Email Campaign,SMB,Positive,75.6,10,12557.31,9,3,1
+Social Media,Startup,No Response,84.1,5,4745.42,59,8,1
+Cold Call,Enterprise,Neutral,65.4,6,47079.81,15,5,1
+Cold Call,Enterprise,Neutral,79.1,7,23001.9,48,11,0
+Cold Call,Startup,No Response,41.4,6,2606.29,65,2,0
+Email Campaign,SMB,Positive,76.2,4,6492.95,38,15,1
+Website,Enterprise,Positive,75.9,5,19764.35,28,9,1
+Trade Show,Enterprise,No Response,89.3,4,27714.46,80,1,0
+Social Media,SMB,Negative,19.3,7,6571.2,72,10,0
+Referral,Startup,Neutral,36.0,1,7740.13,76,28,0
+Email Campaign,Enterprise,Positive,74.1,3,48548.39,14,3,0
+Website,Enterprise,No Response,2.0,3,28850.69,25,2,0
+Partner,SMB,Negative,,5,2981.97,35,8,0
+Trade Show,Individual,Neutral,79.3,5,800.47,15,11,0
+Partner,SMB,Positive,43.3,2,8076.52,35,7,1
+Referral,Individual,Positive,46.5,2,1710.46,23,0,0
+Website,Individual,No Response,32.4,1,1245.94,43,0,0
+Website,SMB,Negative,44.5,1,,63,6,0
+Website,Startup,No Response,45.2,5,7393.14,37,3,0
+Website,Startup,Neutral,41.0,5,1756.7,65,8,0
+,SMB,No Response,39.8,3,1994.6,35,3,0
+Partner,SMB,No Response,50.0,2,5471.17,44,5,0
+,Startup,Neutral,49.8,9,9554.05,30,12,0
+Website,Startup,No Response,97.2,3,897.74,8,1,1
+Social Media,Startup,Neutral,47.3,5,2875.67,2,2,0
+Email Campaign,Individual,Neutral,63.6,3,755.85,17,6,0
+Social Media,SMB,No Response,43.3,4,10435.51,55,2,0
+Email Campaign,Startup,Neutral,43.0,1,6919.88,9,0,0
+Trade Show,Individual,Negative,18.5,7,1689.55,43,11,0
+,Enterprise,Neutral,21.4,10,9147.62,12,2,0
+Cold Call,Enterprise,Neutral,29.4,3,65723.5,34,0,1
+Email Campaign,SMB,Neutral,60.0,2,,25,1,0
+Cold Call,Startup,Neutral,79.7,1,1489.68,19,0,1
+Referral,SMB,Neutral,16.7,1,9392.95,46,15,0
+Cold Call,Startup,No Response,43.9,6,9530.35,80,7,0
+Website,Enterprise,,25.9,9,16182.37,59,0,0
+Social Media,SMB,Neutral,50.2,5,6381.3,22,13,1
+Referral,SMB,No Response,,3,9253.24,76,6,1
+Website,Enterprise,Positive,46.2,5,,82,0,1
+Website,Individual,No Response,55.0,3,2654.83,68,7,0
+Trade Show,Enterprise,Neutral,88.0,4,18321.77,20,0,1
+Referral,Individual,Neutral,,8,,15,10,1
+Email Campaign,Enterprise,No Response,39.3,5,16897.42,87,3,0
+Trade Show,Individual,No Response,59.5,9,862.6,80,5,0
+Website,SMB,,37.8,5,8698.09,38,9,1
+Social Media,Enterprise,Neutral,65.3,4,34733.28,41,5,0
+Referral,Enterprise,Neutral,67.3,4,16714.4,48,4,0
+Website,Enterprise,No Response,25.9,3,32129.14,80,10,0
+Email Campaign,SMB,No Response,59.9,6,7071.05,27,6,0
+Trade Show,Startup,No Response,53.4,7,4739.98,61,6,0
+Referral,SMB,Neutral,68.0,3,22532.15,84,5,1
+Email Campaign,SMB,No Response,74.3,5,13317.29,27,3,0
+Referral,SMB,Positive,66.5,3,,26,5,1
+Cold Call,SMB,Neutral,49.3,5,18851.65,12,3,1
+Email Campaign,Startup,Positive,76.5,6,3247.19,65,14,1
+Email Campaign,SMB,Neutral,36.8,5,19214.98,25,0,0
+Email Campaign,Startup,No Response,26.9,3,5191.92,2,2,0
+Website,Individual,Neutral,2.0,4,2118.78,45,1,0
+,SMB,Neutral,54.5,8,10823.94,50,0,1
+Email Campaign,Enterprise,Negative,37.9,4,54470.89,2,2,0
+Email Campaign,Enterprise,No Response,64.8,0,36746.65,67,1,0
+Website,SMB,Neutral,12.6,3,6528.46,50,2,0
+Cold Call,SMB,Negative,41.8,2,9377.03,42,1,0
+Referral,Individual,Neutral,66.3,6,3373.76,31,7,0
+Website,Startup,No Response,33.3,7,4042.89,58,7,0
+Website,SMB,Positive,65.0,2,,67,0,1
+Cold Call,Startup,Neutral,43.7,6,4626.21,69,6,0
+Social Media,SMB,Neutral,55.3,2,9158.02,35,13,0
+Website,Startup,Positive,69.1,3,752.88,45,2,1
+Social Media,Enterprise,Neutral,77.0,0,,23,0,0
+Cold Call,SMB,Positive,58.0,3,3233.0,20,6,0
+Social Media,Individual,No Response,38.1,1,1359.87,77,1,0
+Cold Call,Startup,Positive,45.9,4,2560.34,36,1,0
+Cold Call,Startup,Positive,70.0,9,6691.23,25,4,1
+Email Campaign,SMB,Negative,33.5,2,5469.98,66,7,0
+Partner,Startup,No Response,,3,6151.61,63,3,1
+Cold Call,SMB,Negative,,3,27968.77,25,8,0
+Cold Call,SMB,Neutral,53.7,3,7134.62,16,3,0
+Email Campaign,Enterprise,Positive,33.8,5,46556.06,57,0,0
+,Enterprise,Neutral,15.3,5,27062.76,82,4,1
+Website,SMB,Neutral,67.5,5,,14,2,1
+Cold Call,Enterprise,Positive,77.2,4,,22,11,0
+,Startup,Negative,16.6,7,6222.06,83,8,0
+Partner,Startup,No Response,64.1,0,,66,9,0
+Cold Call,Individual,No Response,79.8,3,1110.45,54,1,0
+Cold Call,Enterprise,Neutral,69.1,9,19054.08,30,7,0
+Partner,Individual,No Response,46.8,4,1239.79,42,4,1
+Cold Call,Enterprise,Positive,35.2,3,33356.4,17,4,0
+Website,SMB,Negative,57.8,1,7990.16,73,24,0
+Website,Startup,Neutral,61.5,6,3124.09,45,2,0
+Website,Enterprise,Positive,58.1,2,33494.59,71,0,1
+Website,Enterprise,Positive,52.0,5,16956.51,79,11,0
+Cold Call,Enterprise,No Response,32.2,3,21328.13,9,9,0
+Social Media,SMB,Negative,65.3,3,10781.94,77,3,0
+Social Media,Startup,Negative,66.4,5,,28,1,1
+Website,Enterprise,No Response,60.4,4,22869.02,30,3,1
+Email Campaign,Enterprise,Negative,58.4,2,18093.57,41,0,0
+Website,SMB,No Response,92.9,5,4433.41,27,2,0
+Partner,Enterprise,Neutral,42.3,3,27654.24,31,10,0
+Website,Startup,No Response,84.2,2,,62,4,0
+Email Campaign,Individual,Positive,39.9,3,1573.22,29,1,0
+Referral,Startup,Positive,80.4,6,2515.79,55,10,1
+Email Campaign,Individual,Neutral,83.1,3,4327.52,32,0,0
+Referral,SMB,,49.6,7,9229.59,29,0,1
+Social Media,Startup,Negative,92.5,4,8909.95,13,1,0
+Website,Enterprise,,66.3,6,21506.85,77,5,0
+Trade Show,Enterprise,Neutral,36.7,6,90446.62,11,11,1
+,Startup,No Response,47.8,4,6295.25,50,0,0
+Social Media,Enterprise,Neutral,80.9,2,35329.96,24,5,0
+Trade Show,Individual,Positive,76.3,5,1396.23,88,1,1
+Partner,Startup,Neutral,32.7,7,2070.9,7,0,0
+,Individual,Positive,52.9,4,1736.53,38,0,1
+Referral,SMB,Neutral,60.5,1,12567.74,46,9,1
+Website,SMB,Positive,44.8,2,12042.97,88,7,0
+Referral,Startup,Positive,100.0,2,3420.76,14,2,1
+Email Campaign,SMB,Positive,61.1,2,8576.65,75,0,1
+Partner,SMB,Negative,,3,7538.24,7,7,0
+Partner,Startup,Positive,82.2,5,2282.97,26,7,1
+Cold Call,Individual,Neutral,48.0,4,1735.05,75,0,0
+Email Campaign,Startup,Neutral,78.2,4,4924.59,34,5,0
+Trade Show,Enterprise,Neutral,19.3,4,41193.55,53,10,0
+Partner,SMB,Neutral,46.0,2,14721.61,35,23,0
+Website,SMB,Positive,79.1,4,12554.0,80,5,1
+Cold Call,Enterprise,No Response,90.5,3,47929.86,9,4,0
+Social Media,SMB,Neutral,39.0,4,5574.19,88,9,0
+Referral,SMB,,36.4,5,7339.82,21,8,0
+Cold Call,Enterprise,Neutral,68.5,9,87806.28,53,8,1
+Partner,SMB,,42.3,7,2531.59,24,1,0
+Partner,Enterprise,Neutral,50.1,7,30372.21,71,12,0
+Trade Show,SMB,Positive,75.3,5,17259.32,63,23,0
+Social Media,Enterprise,Neutral,44.0,9,24882.74,15,3,0
+Referral,Startup,Positive,12.8,3,5098.53,22,8,1
+Referral,Enterprise,,27.4,5,8930.87,63,9,0
+Cold Call,Individual,No Response,56.2,1,1783.8,45,12,0
+Email Campaign,Enterprise,Positive,15.0,3,56817.49,49,1,0
+Cold Call,SMB,Positive,,3,11344.76,33,4,0
+Email Campaign,SMB,No Response,25.4,7,12790.2,61,14,0
+Referral,Enterprise,Neutral,92.1,4,29606.73,83,6,0
+Social Media,SMB,No Response,100.0,6,,10,3,1
+,Startup,Negative,32.7,5,4579.63,62,2,0
+Referral,Individual,,61.6,3,842.91,84,10,0
+Website,SMB,Neutral,34.9,4,37908.16,20,3,0
+Website,Enterprise,Positive,49.2,6,31061.2,38,3,1
+Trade Show,Startup,No Response,95.7,4,3221.32,51,4,0
+Cold Call,SMB,No Response,45.7,4,9045.3,70,4,0
+Website,Enterprise,,49.7,2,38017.57,62,3,1
+Social Media,Startup,Neutral,35.3,2,4922.35,89,5,0
+Cold Call,SMB,Positive,81.2,7,,50,3,0
+Website,Startup,Positive,2.0,1,3817.11,78,0,0
+Referral,SMB,Positive,46.3,6,6009.29,47,0,1
+Website,SMB,Positive,55.0,1,4625.52,28,3,0
+Email Campaign,Enterprise,Negative,41.5,6,45496.84,61,5,0
+Referral,Startup,Positive,75.0,5,2364.25,36,0,1
+Website,Enterprise,No Response,,8,89928.67,59,10,0
+Website,Startup,Negative,24.9,3,6343.67,58,12,0
+Email Campaign,Startup,Neutral,100.0,8,3350.89,7,7,0
+Website,Startup,Neutral,24.7,6,6214.27,48,1,0
+Trade Show,Enterprise,No Response,84.3,4,16612.7,2,2,1
+,SMB,Neutral,59.3,6,9258.24,37,5,0
+Email Campaign,SMB,Neutral,44.9,1,11607.09,59,3,0
+Cold Call,SMB,No Response,47.0,4,14639.53,59,1,0
+Cold Call,Individual,No Response,55.3,4,3301.71,10,10,0
+Website,SMB,No Response,60.6,4,12227.58,81,6,0
+Social Media,Individual,Negative,35.8,4,596.24,66,11,0
+Trade Show,Enterprise,Neutral,50.9,4,9993.23,28,2,1
+Website,SMB,No Response,39.0,4,11743.06,41,9,0
+Website,Enterprise,No Response,29.3,7,7531.66,12,0,0
+Trade Show,Startup,No Response,38.0,0,7054.48,33,2,0
+Cold Call,Enterprise,No Response,30.7,1,28192.2,61,5,0
+Website,SMB,No Response,46.8,4,8461.28,79,3,0
+Website,Startup,Negative,65.5,4,7483.46,53,7,0
+Email Campaign,SMB,Neutral,,3,8935.31,26,3,0
+Social Media,Enterprise,No Response,99.4,4,27730.45,81,5,0
+Email Campaign,Enterprise,Neutral,7.4,5,37251.64,49,4,0
+Partner,SMB,No Response,66.3,3,4655.46,67,0,0
+,SMB,No Response,56.1,1,10795.58,64,10,0
+Referral,Enterprise,No Response,73.9,3,75102.23,36,3,1
+Cold Call,SMB,Neutral,71.8,5,26432.95,2,2,0
+Referral,Enterprise,,52.4,3,28635.12,57,3,0
+Website,SMB,Neutral,59.8,5,4167.22,80,2,0
+Website,SMB,Positive,39.6,2,24881.53,77,14,0
+Referral,Enterprise,Positive,69.5,7,23888.76,77,0,1
+Email Campaign,Enterprise,Negative,14.7,2,22156.94,31,10,0
+Website,Enterprise,Neutral,73.1,5,68975.6,81,2,1
+Cold Call,Enterprise,Negative,55.5,0,28598.32,2,0,0
+Email Campaign,SMB,Positive,45.3,3,12848.14,29,1,0
+Email Campaign,Individual,No Response,50.9,0,1195.31,56,2,0
+Social Media,Startup,Neutral,52.5,4,6969.36,28,2,0
+Social Media,SMB,No Response,,3,12451.26,3,3,0
+Email Campaign,SMB,No Response,100.0,7,1704.86,16,1,1
+Website,SMB,No Response,82.8,3,12218.63,84,1,1
+Cold Call,Startup,Negative,43.6,3,5187.92,39,12,0
+Email Campaign,Enterprise,,69.9,6,11040.74,15,0,0
+Website,SMB,Positive,70.8,6,4297.08,56,0,1
+Website,SMB,Positive,35.6,5,5042.91,34,2,0
+Website,Enterprise,No Response,28.3,6,34795.66,36,7,1
+Cold Call,SMB,Neutral,54.6,3,6772.3,85,6,0
+Referral,Individual,Neutral,73.8,4,1173.59,49,1,0
+Website,Individual,No Response,20.5,9,1295.22,8,8,0
+Social Media,Enterprise,Neutral,40.1,7,,84,1,0
+Partner,SMB,No Response,68.6,8,8573.33,1,1,1
+Website,SMB,No Response,56.9,4,9348.86,62,21,0
+Partner,SMB,No Response,87.2,7,6495.74,10,0,1
+Website,SMB,No Response,24.9,3,12193.69,25,3,0
+Partner,Enterprise,Negative,100.0,2,40385.1,88,6,0
+,Startup,No Response,22.2,4,4317.36,16,5,0
+Website,Individual,,11.4,3,1942.43,87,0,0
+Social Media,Startup,Positive,54.7,5,1653.61,27,0,0
+Partner,Startup,No Response,31.0,3,4500.78,35,1,0
+Trade Show,SMB,No Response,55.1,3,,84,7,1
+Partner,SMB,Neutral,54.4,3,,67,6,0
+,Enterprise,Neutral,51.7,3,26154.3,27,3,0
+Website,SMB,Neutral,37.5,3,5285.23,66,1,0
+Trade Show,Enterprise,Neutral,65.5,7,55655.86,43,4,1
+Email Campaign,Startup,Negative,49.0,1,8750.06,9,6,0
+Email Campaign,SMB,Neutral,80.3,4,5526.65,23,0,0
+Referral,SMB,Positive,52.0,7,20226.14,21,2,1
+Email Campaign,SMB,Neutral,34.8,2,21921.61,43,14,0
+Website,Individual,Neutral,18.9,6,1166.93,80,18,0
+Social Media,Enterprise,Positive,52.2,5,20332.35,51,5,1
+Website,Enterprise,Neutral,28.1,6,51123.0,15,0,0
+Social Media,Enterprise,Neutral,26.3,3,91430.47,55,11,0
+,Startup,Positive,,4,4523.04,47,4,0
+Cold Call,Individual,No Response,16.9,8,1320.21,35,10,0
+Cold Call,Enterprise,Neutral,87.1,3,16550.06,22,15,0
+Referral,Individual,No Response,59.5,1,1348.65,64,1,0
+Partner,SMB,Neutral,55.0,3,11763.37,50,11,0
+Social Media,Startup,Positive,33.2,2,2708.81,39,2,0
+Referral,Enterprise,Negative,72.8,4,24650.97,18,14,0
+Website,SMB,Neutral,55.9,3,8162.87,11,0,0
+Website,Startup,Positive,40.9,2,,20,3,0
+Cold Call,SMB,No Response,60.4,8,19764.09,56,2,0
+Partner,Enterprise,Positive,19.0,4,17598.26,5,0,1
+Social Media,Startup,No Response,20.0,4,4831.32,7,7,0
+Website,Individual,No Response,31.4,3,815.68,89,0,0
+Trade Show,SMB,Negative,63.7,4,3022.71,24,1,0
+Referral,Startup,Negative,55.9,1,3992.61,11,2,1
+Trade Show,Startup,Positive,79.1,6,3928.57,86,10,1
+Website,SMB,No Response,35.8,3,8678.27,37,8,0
+Email Campaign,Individual,Neutral,68.6,8,1448.74,1,1,1
+Partner,SMB,No Response,53.5,5,8758.12,38,7,0
+Website,Startup,No Response,35.3,8,3825.09,2,1,0
+Email Campaign,Enterprise,Positive,64.5,3,10630.25,28,3,1
+Partner,SMB,Positive,54.5,3,5220.83,85,3,0
+Website,SMB,Positive,42.2,5,10177.06,71,1,0
+,SMB,Positive,56.9,7,9369.03,38,6,1
+Email Campaign,Startup,Positive,53.2,3,824.25,31,5,0
+,Individual,Negative,52.6,4,1892.39,52,6,0
+Website,Enterprise,Neutral,46.9,10,17883.44,56,17,1
+Cold Call,SMB,No Response,27.3,2,10240.16,68,1,0
+Social Media,SMB,No Response,57.6,6,3533.38,49,8,0
+Referral,SMB,No Response,38.3,7,8847.13,7,1,0
+Referral,SMB,Neutral,33.6,3,9771.14,77,0,0
+Trade Show,Startup,Negative,50.7,6,5065.81,30,1,0
+Cold Call,Startup,No Response,72.1,1,,73,4,0
+Trade Show,Enterprise,No Response,60.1,4,32815.41,73,13,0
+Cold Call,SMB,Negative,44.3,6,25783.71,20,10,0
+Partner,SMB,No Response,43.4,3,12465.43,46,7,0
+Email Campaign,SMB,Neutral,70.0,5,9431.82,67,9,0
+Website,Enterprise,Negative,3.3,5,16767.04,32,3,0
+Trade Show,SMB,Neutral,73.5,3,18807.05,71,3,1
+Cold Call,SMB,No Response,14.8,4,13286.17,47,0,0
+Website,Enterprise,Positive,24.9,4,20346.37,82,0,0
+Website,Startup,Positive,,2,1062.02,80,3,0
+Email Campaign,SMB,Neutral,100.0,8,4371.41,86,9,0
+Website,SMB,Positive,92.9,5,2116.68,20,1,1
+Referral,SMB,Negative,71.5,3,8918.01,66,17,0
+Website,Individual,Positive,63.8,3,990.42,67,7,0
+Cold Call,Enterprise,No Response,15.0,2,,41,14,0
+Referral,Enterprise,Positive,59.4,2,39516.78,15,8,0
+Cold Call,SMB,Negative,43.9,2,7618.69,27,2,0
+Referral,SMB,Neutral,38.0,1,22978.33,46,7,0
+Website,SMB,Positive,59.4,8,,77,3,0
+Email Campaign,Startup,Positive,45.6,2,4652.74,82,0,0
+Referral,SMB,Neutral,75.1,5,4057.41,82,3,1
+Email Campaign,Enterprise,Negative,13.4,5,35273.94,85,2,0
+Website,SMB,Negative,57.7,6,15264.99,9,6,0
+Website,Startup,Neutral,36.7,3,5515.13,89,1,1
+Website,Startup,Neutral,47.0,5,4491.12,50,1,1
+Cold Call,Startup,Positive,62.7,4,3154.68,9,2,1
+Referral,SMB,,31.4,2,3649.26,12,0,1
+Social Media,Startup,No Response,59.6,5,6314.51,23,2,0
+Referral,Startup,Positive,51.3,3,2842.68,23,4,1
+Cold Call,Enterprise,No Response,41.5,5,42690.51,10,5,0
+,SMB,Negative,45.6,4,,35,21,0
+Website,Startup,Positive,52.6,7,4413.79,49,0,0
+Cold Call,SMB,Positive,,2,6888.5,28,0,0
+Referral,Startup,Positive,56.2,1,6984.7,60,0,1
+Cold Call,SMB,Positive,49.9,8,9499.61,64,3,1
+Website,SMB,Positive,,4,61413.21,36,13,1
+Social Media,Enterprise,No Response,91.0,4,33556.73,8,5,1
+Partner,Startup,,65.1,10,2946.27,28,9,1
+Website,Individual,No Response,47.6,7,2474.73,55,0,0
+Email Campaign,Enterprise,Negative,59.2,4,38987.64,35,2,0
+Social Media,SMB,Negative,33.4,2,12530.68,52,4,0
+Referral,Enterprise,No Response,46.4,3,61090.7,75,10,0
+Social Media,Enterprise,Positive,49.0,7,,71,2,0
+Email Campaign,Individual,Positive,28.6,7,1203.84,56,7,0
+Partner,SMB,Positive,64.5,3,6008.67,9,7,1
+Partner,SMB,Negative,44.9,3,9205.04,67,0,0
+,SMB,Negative,48.2,4,3832.07,30,12,0
+Cold Call,Individual,Neutral,43.5,5,4018.32,37,10,0
+Cold Call,SMB,Neutral,100.0,1,17943.74,63,10,0
+Website,Startup,Neutral,41.4,6,3394.74,75,0,0
+Referral,SMB,Neutral,10.5,2,3968.43,64,4,0
+Partner,Enterprise,Negative,20.8,9,39661.32,27,1,1
+Website,Startup,Positive,72.7,6,6877.11,41,2,1
+Cold Call,Enterprise,Neutral,85.4,6,21426.62,33,12,0
+Trade Show,Startup,Neutral,41.0,4,4389.06,42,8,0
+Referral,SMB,Positive,84.1,4,6439.45,68,1,1
+Cold Call,Startup,Neutral,72.3,4,7374.54,86,1,0
+Partner,Startup,No Response,51.8,7,5324.91,35,10,0
+Cold Call,Startup,Positive,50.3,6,4616.34,30,18,0
+Website,Enterprise,No Response,60.0,6,100510.19,79,4,0
+Website,Startup,Neutral,75.3,2,2451.02,14,0,1
+Partner,Individual,Positive,64.7,6,2188.24,35,15,0
+Referral,SMB,Positive,41.1,6,7174.15,85,0,0
+Cold Call,SMB,Positive,52.2,6,8135.84,79,5,0
+Website,Startup,Positive,,1,6209.26,73,6,0
+Cold Call,Enterprise,Neutral,61.5,1,17101.15,80,2,0
+Partner,Startup,No Response,75.1,3,3688.03,22,12,0
+Cold Call,Startup,No Response,67.9,2,4471.67,6,0,0
+Partner,Enterprise,Negative,62.0,0,13518.17,77,3,0
+Website,SMB,Neutral,58.4,4,12328.1,44,7,0
+Cold Call,SMB,No Response,75.7,6,18372.86,23,2,1
+Trade Show,SMB,No Response,71.8,3,20905.44,43,4,0
+Cold Call,Individual,Positive,61.8,4,976.21,74,0,0
+Referral,Enterprise,Neutral,40.7,3,40837.75,44,2,1
+Trade Show,SMB,Neutral,64.5,6,12879.06,56,3,0
+Referral,Startup,No Response,54.5,4,2028.77,46,9,0
+Cold Call,Enterprise,Neutral,49.2,3,51198.85,43,4,0
+Partner,Startup,Positive,100.0,1,7614.65,85,5,0
+Website,Enterprise,Negative,22.1,6,24956.26,83,5,0
+Referral,SMB,Positive,77.1,3,10108.91,38,0,1
+Website,Enterprise,Negative,37.0,6,39591.2,73,4,0
+Referral,Startup,No Response,58.9,7,6330.68,65,7,0
+Website,Startup,No Response,100.0,9,2748.58,12,7,1
+Email Campaign,Startup,No Response,,2,5046.83,76,5,0
+Website,Individual,Positive,40.1,4,1574.64,63,3,0
+Email Campaign,Startup,No Response,55.6,3,1824.22,77,1,0
+Referral,Startup,No Response,37.4,4,5395.8,71,5,0
+Referral,SMB,No Response,75.4,5,5462.74,84,4,0
+Referral,Individual,Positive,44.2,6,2970.75,49,1,0
+Email Campaign,Startup,Positive,70.4,9,5466.37,6,6,1
+Cold Call,Individual,Neutral,26.8,2,808.85,25,15,0
+Referral,Enterprise,Neutral,16.2,4,20369.41,14,3,0
+Trade Show,SMB,Neutral,51.0,9,8160.24,21,2,1
+Email Campaign,Startup,No Response,21.5,6,3310.43,51,4,0
+Website,Enterprise,No Response,89.4,6,49763.49,87,15,1
+Trade Show,Enterprise,No Response,22.3,5,41498.35,68,0,0
+Referral,Individual,Positive,33.2,7,2421.17,39,2,1
+Website,SMB,Neutral,65.1,5,15172.36,44,2,0
+Cold Call,Enterprise,Neutral,43.1,4,67166.48,47,5,1
+Website,SMB,Positive,22.6,5,13141.93,37,1,0
+Website,SMB,Positive,100.0,4,9731.3,54,15,1
+Social Media,Startup,Neutral,34.0,4,1556.21,84,3,0
+Website,Individual,Positive,51.7,6,778.55,9,1,0
+Social Media,Individual,Neutral,51.4,4,1901.68,32,1,0
+Partner,Startup,Positive,71.6,3,2568.63,8,1,1
+Email Campaign,Startup,Positive,66.2,4,1466.82,76,11,1
+Email Campaign,SMB,Positive,37.8,6,6154.47,18,6,1
+Email Campaign,Startup,,48.8,7,4831.65,59,9,0
+Partner,Enterprise,Neutral,51.0,5,17451.84,6,0,0
+Referral,Enterprise,Neutral,72.5,3,24831.65,43,6,1
+Website,Individual,Positive,30.3,4,846.84,80,13,0
+Cold Call,Individual,Negative,100.0,5,878.07,85,4,0
+Cold Call,SMB,No Response,39.3,3,11236.25,14,5,0
+Website,Startup,No Response,55.8,7,,59,4,0
+Email Campaign,SMB,Neutral,30.5,2,3962.25,21,0,0
+Website,SMB,No Response,27.4,4,13262.9,65,2,0
+Partner,SMB,Negative,36.8,7,11972.75,48,4,1
+Referral,Enterprise,,34.6,1,35225.57,72,1,0
+Website,SMB,No Response,46.9,2,5568.15,80,6,0
+Website,SMB,Positive,34.5,5,12011.11,32,10,0
+Website,SMB,No Response,71.3,4,,5,1,0
+Referral,Enterprise,Neutral,38.8,3,118997.0,29,8,0
+Website,Individual,Positive,36.3,5,1512.78,20,1,0
+Referral,Startup,Negative,47.4,3,2084.2,12,0,0
+Website,Individual,Negative,77.8,3,1124.97,64,14,0
+Referral,Enterprise,Neutral,60.7,2,31985.89,81,2,0
+Referral,Startup,Negative,53.8,3,3948.38,47,5,0
+Referral,Startup,Neutral,24.5,8,7863.01,48,0,1
+Referral,SMB,Neutral,,5,14759.83,53,0,1
+Website,Enterprise,No Response,27.9,0,64818.68,80,1,0
+Website,SMB,Neutral,84.8,7,7947.35,2,2,1
+Website,SMB,Neutral,67.7,3,5778.2,47,6,0
+Social Media,SMB,No Response,37.0,6,12189.19,78,5,1
+Partner,SMB,Positive,43.6,4,11543.68,15,2,1
+Partner,SMB,Neutral,37.8,2,16582.05,52,3,0
+Cold Call,Startup,Neutral,36.5,2,5491.07,1,1,0
+Cold Call,Enterprise,No Response,66.1,4,34264.31,75,9,0
+Referral,SMB,Positive,49.7,3,6393.41,59,2,1
+Social Media,Startup,Positive,100.0,6,12457.66,86,0,1
+Social Media,Enterprise,No Response,83.5,5,13227.11,27,4,0
+Trade Show,Enterprise,Positive,84.8,2,21487.88,66,0,0
+Trade Show,Enterprise,Neutral,70.8,4,16441.95,69,0,0
+Cold Call,Enterprise,No Response,46.7,2,26504.37,3,0,0
+Social Media,SMB,No Response,69.2,5,5431.88,68,3,0
+Social Media,Enterprise,Positive,48.3,5,25380.47,64,5,1
+Referral,SMB,No Response,91.9,6,5084.68,55,0,1
+Partner,Individual,No Response,64.9,4,2325.06,51,3,0
+Website,Individual,Neutral,61.8,3,953.69,72,0,0
+Partner,Enterprise,No Response,58.8,3,36696.81,10,3,0
+Social Media,SMB,No Response,94.3,3,8060.66,35,12,0
+Website,SMB,No Response,24.5,6,5414.5,25,3,0
+Email Campaign,Startup,Neutral,96.4,5,3743.69,76,8,0
+Website,Startup,No Response,51.9,8,1576.88,16,4,0
+Social Media,Enterprise,Negative,25.1,6,60186.64,6,6,0
+Social Media,Enterprise,Neutral,39.5,7,60155.8,83,6,0
+Email Campaign,SMB,No Response,19.7,7,14151.51,36,5,0
+Trade Show,Individual,No Response,70.4,4,566.18,71,3,0
+Website,Individual,No Response,33.2,3,1432.08,21,3,0
+Referral,Enterprise,Negative,59.7,3,28704.99,63,13,0
+Referral,SMB,Positive,81.0,1,6185.82,83,5,1
+Website,Enterprise,,41.2,7,23757.79,68,14,0
+Cold Call,Startup,No Response,50.1,6,3527.93,27,1,0
+Referral,Individual,Neutral,27.3,6,1519.6,54,17,0
+Referral,SMB,,47.5,3,6347.7,75,1,0
+Cold Call,Enterprise,No Response,100.0,5,54094.81,77,9,0
+Trade Show,SMB,Negative,73.1,2,7083.51,27,1,0
+Referral,SMB,Neutral,50.2,3,5239.47,21,0,1
+Trade Show,Startup,No Response,42.5,4,8519.38,39,2,1
+Cold Call,SMB,Positive,55.1,3,4614.97,23,2,0
+Referral,Individual,Neutral,58.9,10,1703.27,65,7,0
+Cold Call,SMB,Positive,46.8,6,6775.23,53,2,1
+Referral,Enterprise,Neutral,67.7,5,23340.83,43,3,1
+,SMB,Neutral,35.0,4,11639.5,73,1,1
+Cold Call,Enterprise,No Response,34.9,2,38139.54,20,1,0
+Website,SMB,No Response,64.1,2,16553.68,75,17,0
+Referral,Startup,Neutral,30.3,6,3082.25,51,3,0
+Email Campaign,Enterprise,Positive,72.0,7,41877.86,87,4,1
+Referral,Enterprise,Positive,55.7,1,23075.54,54,3,1
+Social Media,Enterprise,Negative,15.8,4,40918.4,68,2,0
+Website,Enterprise,Negative,58.4,5,15725.6,17,4,0
+Partner,Individual,Neutral,18.9,4,3707.82,21,10,0
+Social Media,Individual,Positive,71.3,2,1731.74,50,5,0
+,Enterprise,Neutral,50.5,5,61405.05,21,5,0
+Social Media,Startup,No Response,96.7,4,1145.94,4,0,0
+Website,Startup,Neutral,79.6,5,2288.29,40,14,0
+Cold Call,Individual,Positive,32.7,4,3154.61,24,0,0
+Website,SMB,Neutral,,4,10874.09,58,13,0
+Social Media,SMB,Positive,39.4,8,4628.18,52,1,1
+Email Campaign,SMB,Neutral,29.1,10,11239.22,46,1,0
+Referral,Startup,Positive,96.2,7,2387.72,74,6,0
+Partner,Startup,No Response,55.8,3,4374.81,7,1,0
+Website,SMB,Neutral,76.5,2,5023.83,70,1,0
+,SMB,Positive,49.7,1,13451.01,43,10,0
+Social Media,Startup,Neutral,52.0,1,6352.7,62,0,1
+Website,Startup,Neutral,55.3,4,3291.21,73,6,0
+Email Campaign,SMB,No Response,80.3,3,7422.93,27,0,0
+Social Media,Startup,Negative,62.9,2,1356.58,22,7,0
+Website,SMB,Positive,32.7,4,5596.7,68,0,0
+Cold Call,SMB,Negative,91.7,8,9566.5,57,7,0
+Website,SMB,No Response,49.6,6,17945.26,17,1,0
+Email Campaign,Startup,No Response,46.0,4,3529.71,25,3,1
+Website,Individual,Neutral,2.0,3,1709.53,77,1,0
+Partner,SMB,Neutral,70.0,4,9216.76,50,27,0
+Trade Show,SMB,Positive,58.2,5,6027.37,82,0,1
+Website,SMB,Negative,58.2,6,6121.47,63,2,0
+Referral,Enterprise,No Response,,4,20879.49,19,7,1
+Email Campaign,SMB,Neutral,43.3,3,9303.17,19,1,0
+Email Campaign,Enterprise,Neutral,47.9,1,16860.63,86,5,0
+Cold Call,SMB,Positive,66.2,4,7793.43,66,5,0
+Website,Enterprise,Positive,70.1,4,34350.79,53,0,1
+Website,SMB,No Response,50.9,3,8403.22,61,2,0
+Partner,Startup,Neutral,76.9,4,5294.1,37,0,0
+Cold Call,SMB,No Response,54.3,5,13278.35,28,21,0
+Trade Show,SMB,No Response,44.9,3,7972.78,74,5,0
+Cold Call,Individual,No Response,,4,506.49,80,10,0
+Partner,SMB,No Response,26.1,3,35749.6,81,5,0
+Website,Enterprise,Positive,61.1,3,8542.01,70,8,0
+Website,SMB,No Response,22.1,6,7078.12,78,3,0
+Partner,SMB,No Response,33.4,4,11864.81,47,1,0
+Partner,SMB,Positive,11.6,2,4904.28,28,17,0
+Referral,Enterprise,Positive,52.1,4,100504.44,8,4,1
+Referral,SMB,Positive,91.4,5,8568.15,28,4,1
+Cold Call,SMB,Positive,53.4,7,9940.78,40,0,0
+Referral,SMB,Neutral,70.2,5,5904.73,8,3,1
+Website,SMB,,100.0,4,5254.1,30,0,1
+Trade Show,Enterprise,No Response,64.9,4,19276.35,83,5,1
+Website,SMB,Positive,39.2,7,18336.14,24,5,1
+Email Campaign,Startup,Positive,42.2,5,8477.56,35,3,1
+Website,SMB,Neutral,56.0,2,11735.19,58,15,0
+Website,SMB,Positive,42.1,7,9814.14,79,5,1
+Email Campaign,SMB,Negative,43.7,3,2281.7,83,4,0
+Referral,SMB,,77.7,3,5360.94,73,0,0
+Email Campaign,Individual,Positive,78.6,0,1986.87,14,2,0
+Website,SMB,Positive,19.8,10,4470.52,10,10,1
+Partner,Enterprise,Neutral,,8,15717.58,67,0,0
+Social Media,Individual,No Response,45.8,3,,79,4,0
+Trade Show,Startup,No Response,69.2,6,6756.01,56,4,0
+Website,Startup,Neutral,81.1,2,2155.03,82,5,1
+Referral,Enterprise,No Response,100.0,6,21602.68,60,5,0
+Referral,Enterprise,Neutral,45.8,7,32944.18,32,8,1
+Cold Call,Startup,No Response,46.9,6,2797.4,76,6,0
+Referral,Enterprise,Neutral,68.9,5,53341.23,68,0,0
+Website,Enterprise,Neutral,41.0,4,42554.9,34,0,0
+Referral,Startup,No Response,52.9,4,3619.18,53,0,0
+Website,SMB,No Response,46.9,5,2582.82,52,16,0
+Referral,Enterprise,,2.0,3,13815.32,9,0,1
+Website,Enterprise,Negative,58.7,1,14159.04,25,0,0
+Referral,SMB,Negative,52.0,0,8890.23,21,7,0
+Email Campaign,SMB,Positive,84.0,2,4356.49,26,6,1
+Referral,Individual,No Response,56.1,7,942.74,47,6,0
+Referral,Enterprise,No Response,28.4,7,24352.43,46,0,0
+Cold Call,Enterprise,Neutral,50.3,2,44799.76,77,3,0
+Social Media,SMB,Neutral,10.0,4,19016.87,1,1,0
+Referral,SMB,No Response,29.4,7,7488.4,74,1,1
+Email Campaign,SMB,No Response,70.0,4,21445.5,23,0,0
+Partner,Individual,Neutral,50.6,6,3716.04,32,0,1
+Cold Call,SMB,Positive,76.3,6,10616.01,14,2,1
+Trade Show,SMB,Neutral,12.7,6,,2,2,0
+Social Media,Individual,Negative,50.7,4,1589.32,11,6,0
+Website,Enterprise,No Response,45.5,6,49187.85,20,5,0
+Cold Call,Individual,Positive,77.0,4,1513.11,35,9,0
+Email Campaign,SMB,Negative,70.8,3,10990.74,28,14,0
+Partner,SMB,,70.1,5,4446.18,10,10,0
+Cold Call,Individual,Neutral,89.9,5,1274.35,31,4,0
+Website,SMB,Positive,47.9,3,7656.39,14,0,1
+Email Campaign,SMB,Neutral,85.4,4,5285.93,61,14,0
+Website,SMB,Positive,33.0,5,11869.03,60,5,0
+Social Media,Startup,Neutral,32.2,1,3917.89,6,0,0
+Cold Call,SMB,,72.6,5,6210.76,58,3,1
+Social Media,Enterprise,Negative,,6,49016.47,81,3,0
+Trade Show,Startup,Neutral,68.6,3,6705.78,85,1,0
+Email Campaign,Startup,Negative,58.2,4,3407.79,6,6,0
+Email Campaign,SMB,Negative,79.6,2,7092.06,82,0,0
+Social Media,Enterprise,Positive,54.7,4,15582.27,37,1,0
+Trade Show,SMB,Positive,57.2,2,5911.79,78,17,0
+Trade Show,Enterprise,No Response,67.2,4,35757.95,19,9,0
+Website,Enterprise,No Response,41.4,1,28929.57,62,10,0
+Cold Call,SMB,Neutral,40.5,5,7254.99,72,13,0
+Website,Enterprise,No Response,66.4,1,27229.19,24,1,0
+Trade Show,SMB,No Response,55.4,2,,66,1,0
+Email Campaign,Startup,No Response,47.0,1,1255.6,16,0,0
+Cold Call,SMB,No Response,54.2,1,7548.26,64,9,0
+Website,Individual,Positive,91.1,5,919.42,85,10,1
+Referral,Individual,Positive,46.3,3,1696.63,27,0,0
+Email Campaign,SMB,Positive,45.6,8,8261.28,86,15,0
+Website,Individual,Negative,18.4,3,1292.54,60,1,0
+Website,Individual,Negative,55.1,3,1126.49,45,30,0
+Trade Show,SMB,No Response,70.5,4,8055.21,30,0,1
+Social Media,Startup,Positive,74.4,5,9253.22,49,16,0
+Website,Enterprise,Neutral,58.4,8,16410.79,88,3,0
+Referral,Startup,Positive,77.0,2,2600.64,1,1,1
+Partner,SMB,Neutral,72.1,3,,78,1,0
+Email Campaign,Enterprise,Positive,80.5,7,50726.65,14,9,1
+Email Campaign,SMB,No Response,77.7,7,12207.08,78,9,1
+Referral,Individual,Positive,90.5,5,1744.11,49,36,1
+Referral,SMB,No Response,52.3,5,10658.53,81,12,0
+Website,Enterprise,Negative,26.8,7,35242.43,17,2,0
+Social Media,Enterprise,No Response,70.6,3,17210.07,5,0,0
+Website,SMB,Positive,73.2,7,18815.17,43,2,0
+Website,Startup,Negative,90.5,5,3399.07,70,8,0
+Social Media,Startup,No Response,84.2,5,5133.37,71,3,0
+Partner,SMB,Neutral,98.8,4,11817.36,69,4,0
+Social Media,Enterprise,No Response,69.6,6,,72,2,0
+Cold Call,Enterprise,Negative,61.0,5,32827.65,70,8,0
+Cold Call,SMB,Neutral,25.5,2,7060.16,77,3,0
+Cold Call,Startup,Neutral,62.8,5,3532.37,16,2,0
+Referral,Startup,Neutral,43.8,2,3543.85,21,9,0
+Cold Call,SMB,Positive,60.7,7,7323.54,1,1,1
+Cold Call,SMB,No Response,57.2,1,9000.72,39,0,0
+Email Campaign,SMB,Positive,66.4,7,3729.91,24,0,1
+Trade Show,SMB,Neutral,53.9,0,8204.64,56,1,0
+Partner,SMB,Neutral,76.6,3,16227.44,50,2,0
+Website,Startup,Neutral,2.0,3,1144.91,52,5,0
+Referral,SMB,Neutral,60.2,8,8206.25,59,7,0
+Website,Individual,No Response,82.5,1,652.05,89,3,0
+,SMB,Neutral,97.1,3,5898.51,10,6,1
+Referral,Enterprise,Positive,72.1,5,16002.67,25,10,1
+Website,Enterprise,Negative,93.1,4,9915.62,38,0,1
+,SMB,,59.7,1,6489.89,7,7,0
+Cold Call,SMB,Neutral,56.1,1,,73,1,0
+Trade Show,SMB,Neutral,67.6,3,6627.52,35,5,0
+Website,Startup,Positive,55.9,5,1800.81,15,5,1
+Website,SMB,Positive,38.8,3,13089.94,47,7,0
+Referral,Startup,Neutral,44.7,5,11903.76,18,7,1
+Website,Startup,Negative,31.5,5,3320.24,35,6,0
+Referral,SMB,No Response,67.6,2,6881.71,58,4,0
+Partner,SMB,Neutral,56.3,2,4656.79,29,1,1
+Website,Enterprise,Negative,48.1,3,39241.33,75,12,0
+Website,SMB,Neutral,43.5,6,10994.66,23,4,0
+Email Campaign,Startup,Positive,,4,8434.6,11,11,0
+Cold Call,Individual,Neutral,73.2,3,662.81,39,1,0
+Email Campaign,SMB,Positive,31.1,10,6031.49,18,5,0
+Referral,SMB,Negative,27.7,1,10237.4,62,4,0
+Social Media,Startup,Neutral,77.0,9,,47,7,0
+Website,Startup,No Response,25.7,2,844.55,14,2,0
+Cold Call,SMB,Neutral,68.0,3,8751.43,30,7,0
+Email Campaign,Startup,Negative,91.6,6,5408.25,78,9,0
+Trade Show,Enterprise,No Response,91.6,3,34096.7,73,3,0
+Referral,Enterprise,,72.2,2,24910.49,58,0,0
+Email Campaign,Enterprise,Positive,71.6,4,24527.58,81,1,0
+Website,Enterprise,Negative,100.0,5,27405.9,10,3,0
+Website,Individual,Neutral,4.6,3,901.15,66,0,0
+Website,SMB,Neutral,45.8,7,5709.48,3,3,0
+Social Media,SMB,Negative,74.7,5,5229.27,54,0,1
+Referral,SMB,Positive,48.6,3,6011.53,5,0,1
+Social Media,SMB,Neutral,83.3,9,13478.98,31,2,1
+Website,SMB,Neutral,55.1,4,11899.6,9,3,0
+Trade Show,Enterprise,Neutral,58.9,3,29787.66,23,2,1
+Social Media,Startup,Neutral,50.0,7,6284.37,58,4,0
+Website,Enterprise,Positive,44.5,6,33737.76,70,36,0
+Website,Startup,Positive,44.0,7,11451.87,84,18,0
+Website,Enterprise,Positive,62.0,4,65219.95,88,3,1
+Trade Show,Startup,Positive,39.0,3,1547.55,12,12,0
+Website,Startup,Negative,77.0,6,4377.22,82,4,0
+Cold Call,Enterprise,Neutral,70.4,3,20866.57,26,10,0
+Cold Call,Enterprise,Neutral,80.2,4,38093.43,79,0,0
+Social Media,Individual,Neutral,31.2,4,1315.91,78,2,0
+Cold Call,SMB,,18.6,6,4711.58,82,22,0
+Cold Call,Startup,Positive,55.9,6,6058.92,46,5,0
+Partner,Enterprise,Positive,100.0,7,39323.85,67,0,1
+Website,SMB,No Response,83.9,1,6985.35,39,3,0
+Social Media,SMB,Neutral,43.8,6,6873.72,7,1,0
+Website,Individual,No Response,65.3,8,1169.64,43,2,0
+Cold Call,SMB,Negative,72.0,2,4335.32,18,3,0
+Trade Show,Startup,No Response,25.9,3,4944.62,9,1,0
+Email Campaign,Startup,Positive,86.1,5,2860.07,12,0,1
+Email Campaign,Enterprise,Positive,52.3,3,27203.67,20,2,0
+Referral,SMB,Positive,54.0,3,10754.98,71,3,1
+Referral,Enterprise,No Response,56.5,1,38094.95,86,3,0
+Referral,SMB,,81.2,8,13623.49,76,7,1
+Cold Call,Startup,Negative,39.4,2,6200.58,58,15,0
+Cold Call,SMB,Neutral,18.4,3,6516.05,79,2,0
+Referral,SMB,No Response,63.1,6,19898.57,26,0,0
+Referral,Startup,Neutral,11.0,4,4094.25,81,3,0
+Website,SMB,No Response,49.4,4,8387.67,85,13,1
+Referral,SMB,Neutral,82.1,8,,14,2,1
+Website,SMB,Positive,68.7,2,22709.22,36,6,0
+Trade Show,Enterprise,Positive,78.9,8,25260.34,25,0,1
+Email Campaign,Startup,Negative,69.6,5,11868.56,13,3,0
+Website,SMB,Neutral,100.0,4,3840.33,16,1,1
+Email Campaign,SMB,Neutral,43.1,4,3013.77,86,4,0
+Trade Show,Enterprise,Neutral,64.8,4,27915.58,17,0,0
+Website,SMB,Neutral,46.4,6,12812.82,60,0,0
+Website,SMB,Negative,77.0,5,15729.34,78,2,1
+Website,SMB,Positive,54.6,4,6047.92,68,6,0
+Website,Startup,Positive,93.8,2,1889.06,41,6,1
+Social Media,Startup,No Response,,7,,3,3,0
+Partner,Enterprise,Neutral,87.0,2,41024.73,38,9,1
+Website,Startup,Positive,69.0,5,5854.92,26,4,0
+Social Media,SMB,Positive,55.3,4,7282.09,77,12,0
+Website,Individual,Positive,67.9,1,1711.74,85,6,0
+Email Campaign,Enterprise,Positive,61.7,5,29421.23,21,0,0
+Social Media,SMB,Positive,63.8,5,11626.95,14,4,1
+Referral,SMB,Positive,51.4,1,14307.23,73,0,0
+Website,SMB,,40.6,3,13515.81,78,7,0
+Email Campaign,Startup,No Response,,7,8324.4,88,0,0
+Partner,SMB,Negative,19.0,4,7235.86,69,1,0
+Website,Enterprise,Neutral,74.5,5,30999.46,42,8,0
+Website,SMB,Neutral,28.8,2,10339.0,34,3,0
+Website,Individual,Negative,51.2,2,2257.19,6,6,0
+Cold Call,Startup,No Response,,1,4546.3,79,2,0
+Email Campaign,SMB,Neutral,74.5,1,3973.47,89,0,1
+Social Media,SMB,Positive,17.0,4,7100.09,83,6,0
+Social Media,Enterprise,Neutral,54.0,4,21889.58,52,1,0
+Trade Show,Individual,Neutral,66.1,6,1808.29,78,0,0
+Social Media,Startup,Neutral,57.1,6,2307.03,1,1,0
+,SMB,Positive,85.6,6,51109.82,37,2,1
+,Individual,Negative,37.9,7,,10,1,0
+Referral,Enterprise,Neutral,10.9,6,26041.13,53,0,1
+Referral,Startup,No Response,73.8,3,3518.16,1,1,0
+Partner,Enterprise,Positive,44.2,6,29010.75,28,0,0
+Email Campaign,Enterprise,No Response,17.3,5,13897.83,38,1,0
+Partner,SMB,No Response,52.5,4,9432.69,12,12,0
+Referral,SMB,Positive,83.1,3,2750.07,8,2,1
+,Individual,No Response,28.2,4,2339.61,81,2,0
+,SMB,No Response,100.0,5,8565.99,25,0,1
+Website,Startup,No Response,37.6,3,2913.93,88,7,0
+Website,Startup,Positive,57.9,5,2038.22,33,5,0
+Cold Call,Startup,Negative,29.2,4,11815.27,6,6,0
+Website,Individual,Neutral,56.9,6,1690.66,10,6,1
+Partner,SMB,Positive,53.1,5,8441.3,62,14,0
+Website,SMB,Positive,23.2,0,7541.45,2,2,0
+Website,Enterprise,Positive,100.0,0,50185.94,85,1,1
+Social Media,SMB,Neutral,45.1,7,7436.75,23,13,0
+Website,Individual,,45.1,5,1772.61,55,19,0
+,SMB,No Response,77.3,5,7193.51,40,3,1
+Social Media,SMB,Positive,95.9,9,12120.87,5,5,1
+,Enterprise,Negative,80.8,3,31525.73,63,10,0
+Email Campaign,SMB,Positive,29.6,0,7174.74,2,2,1
+Email Campaign,Startup,No Response,60.7,4,3371.28,71,2,0
+Social Media,SMB,Negative,14.6,2,6987.16,45,2,0
+Social Media,Startup,No Response,75.8,2,12013.78,27,11,0
+Email Campaign,Startup,No Response,,7,3269.43,84,21,0
+Email Campaign,Startup,No Response,38.3,2,3559.76,19,2,0
+Referral,SMB,Positive,55.9,4,5107.08,25,16,0
+Email Campaign,Startup,Positive,65.8,5,2874.88,58,0,0
+Partner,Enterprise,Neutral,50.3,8,18181.66,32,8,0
+Email Campaign,SMB,Positive,89.4,4,10887.14,44,19,1
+Email Campaign,Startup,Neutral,71.9,6,11834.72,71,3,0
+Cold Call,Startup,Positive,70.2,1,9438.43,82,4,0
+Social Media,Enterprise,Negative,29.0,3,35503.13,72,7,0
+Partner,Startup,Negative,93.4,4,1070.72,8,3,1
+Website,Enterprise,No Response,38.3,8,18952.07,84,6,0
+Website,SMB,No Response,94.2,5,3211.09,38,4,0
+Cold Call,Individual,Positive,100.0,3,611.62,75,0,0
+Cold Call,SMB,Positive,67.3,5,4977.73,26,2,0
+Email Campaign,Startup,No Response,78.7,10,3401.36,53,1,1
+Website,SMB,No Response,2.0,4,4586.5,86,9,0
+Referral,Startup,Neutral,51.7,4,6090.45,84,4,1
+Email Campaign,Startup,Neutral,80.2,2,7522.06,59,0,0
+Email Campaign,Startup,Neutral,76.3,4,1449.37,55,3,0
+Email Campaign,Enterprise,Positive,29.2,4,46289.58,3,0,1
+Social Media,Startup,Neutral,49.5,2,10678.78,54,1,0
+Email Campaign,Enterprise,Neutral,2.0,3,17862.32,38,5,0
+Social Media,Individual,No Response,65.1,4,1456.94,2,2,0
+Email Campaign,Enterprise,Negative,14.6,5,36174.51,85,5,0
+Cold Call,Enterprise,Neutral,80.9,3,,41,6,0
+Email Campaign,Startup,No Response,82.0,6,8702.71,69,11,0
+Website,SMB,No Response,45.6,3,5980.02,4,4,0
+Referral,SMB,Positive,67.5,6,4259.44,22,0,1
+Cold Call,Startup,No Response,51.2,2,3093.26,80,8,0
+Trade Show,Enterprise,Neutral,61.3,1,14829.38,84,1,0
+Email Campaign,Enterprise,Neutral,30.8,8,27374.55,1,1,0
+Website,SMB,Positive,69.7,6,10412.9,80,1,1
+,SMB,Negative,19.9,3,9468.51,28,8,0
+Website,Enterprise,Negative,15.7,4,29307.45,20,5,1
+Social Media,Enterprise,Positive,53.3,1,26246.59,89,2,1
+Social Media,SMB,Positive,51.4,1,10229.99,48,0,0
+Email Campaign,SMB,Positive,62.0,4,19631.39,71,5,0
+Email Campaign,Enterprise,No Response,41.7,2,24282.6,13,1,0
+Referral,Startup,No Response,97.5,6,4090.86,68,6,1
+Cold Call,Startup,Positive,59.5,3,6476.02,33,14,0
+Trade Show,Enterprise,No Response,61.1,2,28674.51,64,9,0
+Social Media,SMB,Neutral,60.3,2,11320.94,59,4,0
+Cold Call,Individual,Neutral,78.1,4,2088.1,5,1,1
+Referral,SMB,Neutral,68.7,2,9081.19,78,2,0
+Website,SMB,Neutral,65.7,6,10629.44,26,10,0
+Website,SMB,Neutral,72.2,4,7933.16,33,3,1
+Website,Enterprise,Positive,15.9,7,30448.49,72,1,1
+Referral,Startup,Neutral,16.7,4,,79,1,0
+Partner,Individual,Negative,54.3,4,3969.17,80,3,0
+Cold Call,Individual,Neutral,51.7,3,737.33,41,6,0
+Website,Enterprise,Negative,68.8,3,21553.6,32,0,0
+Website,SMB,Neutral,56.4,6,16605.32,73,5,0
+Referral,Enterprise,No Response,68.8,7,17122.99,24,6,1
+Social Media,SMB,Neutral,28.6,6,6701.37,58,2,0
+Referral,SMB,No Response,55.8,3,6625.24,21,5,0
+Social Media,Startup,Positive,26.5,5,8700.99,19,2,0
+Social Media,Enterprise,Positive,64.5,7,27302.06,49,1,1
+Website,Individual,Positive,14.7,1,931.62,77,3,0
+Email Campaign,Enterprise,Positive,63.7,6,34702.14,26,0,0
+Partner,Enterprise,Negative,23.7,2,35417.64,65,1,0
+Referral,Startup,Negative,47.6,5,2806.95,2,2,0
+Website,Startup,,75.7,5,2016.62,63,13,0
+Partner,SMB,Positive,61.0,1,10919.26,35,0,0
+Trade Show,SMB,Negative,19.8,2,6759.06,7,0,0
+Cold Call,Enterprise,No Response,41.2,5,15859.38,50,0,0
+Cold Call,Enterprise,Neutral,23.0,4,,22,0,0
+Website,SMB,Neutral,18.7,5,26002.13,57,8,0
+,SMB,No Response,58.6,7,9395.4,4,4,1
+Cold Call,SMB,Positive,68.3,2,5255.46,31,3,0
+Cold Call,Enterprise,Neutral,80.0,6,26583.6,83,13,0
+Partner,SMB,Neutral,82.4,4,7976.76,71,1,1
+Referral,Individual,Neutral,98.3,4,2188.76,31,3,0
+Social Media,Startup,Positive,74.4,5,9253.22,49,16,0
+Social Media,Startup,No Response,29.8,2,8051.44,6,2,0
+Referral,Enterprise,No Response,37.2,6,56751.01,78,1,0
+Referral,SMB,Positive,53.6,5,5840.93,2,0,0
+Social Media,Startup,Neutral,57.1,6,2307.03,1,1,0
+Email Campaign,Enterprise,Neutral,34.5,3,70063.89,87,14,0
+Cold Call,Individual,Neutral,51.7,3,737.33,41,6,0
+Cold Call,Startup,Positive,,3,2082.99,64,1,0
+Email Campaign,Enterprise,Neutral,,3,39342.8,16,2,0
+Cold Call,SMB,Neutral,65.0,8,3578.85,32,15,0
+Cold Call,Individual,No Response,86.7,4,1438.84,68,36,0
+Website,Individual,No Response,59.2,3,1281.8,80,5,0

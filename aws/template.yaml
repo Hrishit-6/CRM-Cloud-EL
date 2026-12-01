@@ -1,0 +1,270 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  CloudPulse CRM - Serverless AWS Architecture
+  S3 + CloudFront (Frontend), API Gateway + Lambda Container Images (Backend + ML),
+  Amazon RDS/Supabase PostgreSQL, EventBridge Automation, CloudWatch, IAM, Optional Cognito.
+
+Parameters:
+  DatabaseUrl:
+    Type: String
+    NoEcho: true
+    Description: PostgreSQL connection string (Amazon RDS or Supabase PostgreSQL)
+  JwtSecretKey:
+    Type: String
+    NoEcho: true
+    Description: Secret key used for signing JWT tokens
+  AllowPublicRegistration:
+    Type: String
+    Default: 'true'
+    AllowedValues: ['true', 'false']
+    Description: Set to 'false' in production to require Admin user creation
+  MlHighThreshold:
+    Type: Number
+    Default: 75
+  MlMediumThreshold:
+    Type: Number
+    Default: 40
+  FollowupStaleDays:
+    Type: Number
+    Default: 3
+
+Globals:
+  Function:
+    Timeout: 30
+    MemorySize: 1024
+    Environment:
+      Variables:
+        DATABASE_URL: !Ref DatabaseUrl
+        JWT_SECRET_KEY: !Ref JwtSecretKey
+        ALLOW_PUBLIC_REGISTRATION: !Ref AllowPublicRegistration
+        ML_HIGH_PRIORITY_THRESHOLD: !Ref MlHighThreshold
+        ML_MEDIUM_PRIORITY_THRESHOLD: !Ref MlMediumThreshold
+        FOLLOWUP_STALE_DAYS: !Ref FollowupStaleDays
+        ENABLE_LOCAL_SCHEDULER: 'false'
+        ML_S3_BUCKET: !Ref MlModelsBucket
+        ML_S3_KEY: models/lead_conversion_model.joblib
+
+Resources:
+  # 1. Amazon S3 Buckets (Frontend Static Hosting & ML Model Storage)
+  FrontendBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub 'cloudpulse-crm-frontend-${AWS::AccountId}-${AWS::Region}'
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  MlModelsBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub 'cloudpulse-crm-ml-models-${AWS::AccountId}-${AWS::Region}'
+      VersioningConfiguration:
+        Status: Enabled
+
+  # 2. Amazon CloudFront Origin Access Control, Distribution & S3 Policy
+  FrontendOAC:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub 'CloudPulseFrontendOAC-${AWS::StackName}'
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  FrontendDistribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        DefaultRootObject: index.html
+        Origins:
+          - Id: S3FrontendOrigin
+            DomainName: !GetAtt FrontendBucket.RegionalDomainName
+            OriginAccessControlId: !Ref FrontendOAC
+            S3OriginConfig: {}
+        DefaultCacheBehavior:
+          TargetOriginId: S3FrontendOrigin
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods: [GET, HEAD, OPTIONS]
+          CachedMethods: [GET, HEAD]
+          ForwardedValues:
+            QueryString: false
+        CustomErrorResponses:
+          - ErrorCode: 403
+            ResponseCode: 200
+            ResponsePagePath: /index.html
+          - ErrorCode: 404
+            ResponseCode: 200
+            ResponsePagePath: /index.html
+
+  FrontendBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref FrontendBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: AllowCloudFrontReadViaOAC
+            Effect: Allow
+            Principal:
+              Service: cloudfront.amazonaws.com
+            Action: s3:GetObject
+            Resource: !Sub '${FrontendBucket.Arn}/*'
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub 'arn:aws:cloudfront::${AWS::AccountId}:distribution/${FrontendDistribution}'
+
+  # 3. Amazon API Gateway
+  CrmHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: ['*']
+        AllowHeaders: ['Content-Type', 'Authorization']
+        AllowMethods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS']
+
+  # 4. AWS Lambda Functions (Container Images to avoid 250 MB zip limit)
+  CoreApiLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageConfig:
+        Command: ['aws.lambdas.api_handler.lambda_handler']
+      Policies:
+        - AWSLambdaBasicExecutionRole
+        - S3ReadPolicy:
+            BucketName: !Ref MlModelsBucket
+      Events:
+        ApiCatchAll:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CrmHttpApi
+            Path: /api/{proxy+}
+            Method: ANY
+    Metadata:
+      Dockerfile: aws/container/Dockerfile.api
+      DockerContext: ../
+      DockerTag: crm-api-v1
+
+  CustomersLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageConfig:
+        Command: ['aws.lambdas.customers_handler.lambda_handler']
+      Policies:
+        - AWSLambdaBasicExecutionRole
+      Events:
+        CustomersApi:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CrmHttpApi
+            Path: /api/customers/{proxy+}
+            Method: ANY
+        CustomersRoot:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CrmHttpApi
+            Path: /api/customers
+            Method: ANY
+    Metadata:
+      Dockerfile: aws/container/Dockerfile.api
+      DockerContext: ../
+      DockerTag: crm-api-v1
+
+  LeadsLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageConfig:
+        Command: ['aws.lambdas.leads_handler.lambda_handler']
+      Policies:
+        - AWSLambdaBasicExecutionRole
+        - S3ReadPolicy:
+            BucketName: !Ref MlModelsBucket
+      Events:
+        LeadsApi:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CrmHttpApi
+            Path: /api/leads/{proxy+}
+            Method: ANY
+        LeadsRoot:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CrmHttpApi
+            Path: /api/leads
+            Method: ANY
+    Metadata:
+      Dockerfile: aws/container/Dockerfile.api
+      DockerContext: ../
+      DockerTag: crm-api-v1
+
+  MlInferenceLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      Policies:
+        - AWSLambdaBasicExecutionRole
+        - S3ReadPolicy:
+            BucketName: !Ref MlModelsBucket
+      Events:
+        PredictEndpoint:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CrmHttpApi
+            Path: /api/ml/predict
+            Method: POST
+    Metadata:
+      Dockerfile: aws/container/Dockerfile
+      DockerContext: ../
+      DockerTag: ml-inference-v1
+
+  # 5. EventBridge Scheduled Follow-up Automation Lambda
+  FollowupAutomationLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageConfig:
+        Command: ['aws.lambdas.followup_automation_handler.lambda_handler']
+      Policies:
+        - AWSLambdaBasicExecutionRole
+      Events:
+        EverySixHours:
+          Type: Schedule
+          Properties:
+            Schedule: rate(6 hours)
+            Name: !Sub 'CrmStaleLeadFollowupRule-${AWS::StackName}'
+            Description: Generates follow-up reminders for active leads idle >= 3 days
+    Metadata:
+      Dockerfile: aws/container/Dockerfile.api
+      DockerContext: ../
+      DockerTag: crm-api-v1
+
+  # 6. Optional Amazon Cognito User Pool
+  CrmUserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: !Sub 'CloudPulseCRMUsers-${AWS::StackName}'
+      AutoVerifiedAttributes: [email]
+      UsernameAttributes: [email]
+
+Outputs:
+  ApiGatewayUrl:
+    Description: Invoke URL for API Gateway
+    Value: !Sub 'https://${CrmHttpApi}.execute-api.${AWS::Region}.amazonaws.com'
+  FrontendBucketName:
+    Description: S3 bucket for React frontend static files
+    Value: !Ref FrontendBucket
+  CloudFrontDistributionId:
+    Description: CloudFront distribution ID (for cache invalidation)
+    Value: !Ref FrontendDistribution
+  CloudFrontUrl:
+    Description: Public HTTPS CloudFront URL serving React SPA
+    Value: !Sub 'https://${FrontendDistribution.DomainName}'
+  MlModelsBucketName:
+    Description: S3 bucket for ML Joblib artifacts
+    Value: !Ref MlModelsBucket

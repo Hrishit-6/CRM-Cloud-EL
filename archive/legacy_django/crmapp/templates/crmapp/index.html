@@ -1,0 +1,35 @@
+{% extends "crmapp/base.html" %}
+{% load static %}
+
+{% block content %}
+
+    <body>
+    <br>
+    <br>
+
+    <div class="text-center">
+
+        <h3>Manage with the best CRM tool ever!</h3>
+        <br>
+
+        <h5>A stabilized system for tracking the customer records for increased
+        productivity and time management.</h5>
+        <hr>
+        
+        {% if not user.is_authenticated %}
+            <a class="btn btn-primary" type="button" href="{% url 'register' %}"> Create your account &nbsp; <i class="fa fa-user-plus" aria-hidden="true"></i> </a>
+        {% endif %}
+
+        {% if user.is_authenticated %}
+            <a href="{% url 'dashboard' %}" class="btn btn-dark"> Return to dashboard &nbsp; <i class="fa fa-arrow-left" aria-hidden="true"></i> </a>
+        {% endif %}
+
+        <br>
+        <br>
+        <img src="{% static 'assets/home-crm-image.png' %}" alt="Welcome to CRM" style="max-width: 100%; height: auto;">
+    
+    </div>
+
+    </body>
+
+{% endblock %}
