@@ -162,9 +162,9 @@ def create_app(config_object=Config) -> Flask:
         elif os.getenv("AUTO_INIT_DB", "false").lower() == "true":
             db.create_all()
             if not models.User.query.first():
-                from seed import seed_database
+                from seed import seed_current_context
 
-                seed_database(reset=False)
+                seed_current_context(reset=False)
 
     _start_local_scheduler(app)
     return app
